@@ -2,12 +2,12 @@
   "icao": "SBCF",
   "name": "Belo Horizonte / Tancredo Neves, INTL (Confins)",
   "elevation": "2721'",
-  "ta": "8000'",
+  "ta": "10000'",
   "msa": "7000' (25NM ARP)",
   "fir": "Brasília (SBBS)",
   "operational": {
-    "transitionAltitude": 8000,
-    "transitionAltitudeSource": "Carta DECEA AIRAC 2408A1 — confirmar com o MOPS da TMA Belo Horizonte",
+    "transitionAltitude": 10000,
+    "transitionAltitudeSource": "Carta DECEA AIRAC 2612A2 — confirmar com o MOPS da TMA Belo Horizonte",
     "magneticVariation": -23,
     "magneticVariationSource": "Carta DECEA — VAR 23°W",
     "ivaoWikiUrl": "https://wiki.br.ivao.aero/atcops/mops/sbbs"
