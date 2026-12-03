@@ -315,6 +315,7 @@
     "fixes": [
       "DOTBI",
       "RELOP",
+      "DORMU",
       "SV081",
       "SV043",
       "KIBIX"

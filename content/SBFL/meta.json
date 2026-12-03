@@ -13,9 +13,9 @@
     "magneticVariationSource": "Carta DECEA — VAR 20°W"
   },
   "airac": {
-    "cycle": "2607A1",
-    "effective": "2026-07-09",
-    "checkedAt": "2026-09-09",
+    "cycle": "2612A1",
+    "effective": "2026-11-26",
+    "checkedAt": "2026-12-03",
     "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBFL"
   },
   "frequencies": {

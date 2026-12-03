@@ -15,9 +15,9 @@
     "magneticVariationSource": "Carta DECEA — VAR 23°W"
   },
   "airac": {
-    "cycle": "AMDT 2608A1",
-    "effective": "2026-08-06",
-    "checkedAt": "2026-09-08",
+    "cycle": "2612A1",
+    "effective": "2026-11-26",
+    "checkedAt": "2026-12-03",
     "source": "https://aisweb.decea.mil.br/?i=aerodromos&codigo=SBSV"
   },
   "frequencies": {

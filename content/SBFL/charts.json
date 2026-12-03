@@ -1,6 +1,6 @@
 {
   "icao": "SBFL",
-  "syncedAt": "2026-11-12",
+  "syncedAt": "2026-12-03",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBFL",
   "charts": [
     {
@@ -213,10 +213,10 @@
     {
       "key": "rwy-14-32-03-21",
       "type": "VAC",
-      "name": "RWY 14/32-03/21",
+      "name": "RWY 14/32  03/21",
       "code": "",
-      "amdt": "2407A1",
-      "date": "2024-07-11",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBFL/vac-rwy-14-32-03-21-rwy-14-32-03-21.pdf"
     }
   ]

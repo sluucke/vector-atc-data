@@ -1,25 +1,25 @@
 {
-  "CF01F": {
-    "file": "/charts/SBCF/iac-cf01f-rnp-rwy-16.pdf",
+  "CF00Y": {
+    "file": "/charts/SBCF/iac-cf00y-ils-x-rwy-16.pdf",
     "pages": {
       "1": {
         "width": 413.86,
         "height": 623.62,
         "affine": [
-          149.1901368,
+          167.6210279,
           0,
-          -4925782.787,
+          -4936758.953,
           0,
-          -149.1901368,
-          -2181093.987
+          -167.6210279,
+          -2180396.742
         ],
         "fixes": [
-          "CF039",
-          "OSOMI",
-          "TISLO",
-          "UGTES"
+          "AKPUV",
+          "ILVOV",
+          "UGTES",
+          "VADON"
         ],
-        "rmsMeters": 375
+        "rmsMeters": 365
       }
     }
   },
@@ -48,30 +48,38 @@
       }
     }
   },
-  "CF01P": {
-    "file": "/charts/SBCF/star-cf01p-rnav-sinix-1b-rwy-34.pdf",
+  "CF01R": {
+    "file": "/charts/SBCF/sid-cf01r-rnav-enlun-1a-rwy-16.pdf",
     "pages": {
       "1": {
-        "width": 413.86,
-        "height": 623.62,
+        "width": 623.62,
+        "height": 413.86,
         "affine": [
-          376.5753772,
+          337.8581451,
           0,
-          -4996167.535,
+          -4983059.058,
           0,
-          -376.5753772,
-          -2175085.854
+          -337.8581451,
+          -2110140.548
         ],
         "fixes": [
-          "CF039",
-          "CF048",
-          "CF051",
-          "CF072",
-          "EVSEL",
-          "KIBAP",
-          "SINIX"
+          "ANSEM",
+          "BUSUP",
+          "CF088",
+          "CF089",
+          "CF092",
+          "CF093",
+          "CF094",
+          "CF099",
+          "CF111",
+          "CF143",
+          "CF186",
+          "EGBIG",
+          "ENLUN",
+          "TILTA",
+          "UBNAK"
         ],
-        "rmsMeters": 920
+        "rmsMeters": 674
       }
     }
   }

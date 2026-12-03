@@ -1,364 +1,508 @@
 [
   {
-    "id": "sid-dobta1a",
+    "id": "sid-bixem1a",
     "type": "SID",
     "runway": "16",
-    "name": "DOBTA 1A",
+    "name": "BIXEM 1A",
     "category": "RNAV",
     "chartKey": "CF01U",
-    "geometryKey": "SID|DOBTA1A|16",
+    "geometryKey": "SID|BIXEM1A|16",
     "notes": "",
     "fixes": [
-      "KUMEV",
-      "DEVAD",
-      "CF052",
-      "CF071",
-      "DOBTA",
-      "MOTMA",
-      "ANDEM",
-      "KOVED",
+      "CF001",
+      "BIXEM",
+      "MUKAN",
+      "EGLEP",
+      "CF073",
+      "LOGUP",
       "DEUCA",
-      "NEKEG",
-      "MIMIP"
+      "CF003",
+      "CF187",
+      "ILTUP",
+      "OLEAR",
+      "TRIVI",
+      "CF076",
+      "CF077",
+      "MIMIP",
+      "CF168",
+      "CF078",
+      "GIMPO"
     ],
-    "commonRoute": "KUMEV → DEVAD → CF052 → CF071 → DOBTA",
+    "commonRoute": "CF001 → BIXEM",
     "transitions": [
       {
-        "fix": "ANDEM",
-        "desc": "42.98 NM · via MOTMA"
+        "fix": "DEUCA",
+        "desc": "21.55 NM · via MUKAN → EGLEP → CF073 → LOGUP"
       },
       {
-        "fix": "DEUCA",
-        "desc": "25.21 NM · via KOVED"
+        "fix": "OLEAR",
+        "desc": "56.15 NM · via MUKAN → CF003 → CF187 → ILTUP"
       },
       {
         "fix": "MIMIP",
-        "desc": "7.3 NM · via NEKEG"
-      }
-    ]
-  },
-  {
-    "id": "sid-isnuv2a",
-    "type": "SID",
-    "runway": "16",
-    "name": "ISNUV 2A",
-    "category": "RNAV",
-    "chartKey": "CF01R",
-    "geometryKey": "SID|ISNUV2A|16",
-    "notes": "",
-    "fixes": [
-      "VUPER",
-      "ISNUV",
-      "UPUKO",
-      "KADOR",
-      "ANPEK",
-      "EVTEK",
-      "ILPIR"
-    ],
-    "commonRoute": "VUPER → ISNUV",
-    "transitions": [
-      {
-        "fix": "KADOR",
-        "desc": "40.57 NM · via UPUKO"
-      },
-      {
-        "fix": "EVTEK",
-        "desc": "41.47 NM · via ANPEK"
-      },
-      {
-        "fix": "ILPIR",
-        "desc": "14.48 NM"
-      }
-    ]
-  },
-  {
-    "id": "sid-kubex3a",
-    "type": "SID",
-    "runway": "16",
-    "name": "KUBEX 3A",
-    "category": "RNAV",
-    "chartKey": "CF01S",
-    "geometryKey": "SID|KUBEX3A|16",
-    "notes": "",
-    "fixes": [
-      "VADON",
-      "KUBEX",
-      "OPSAB",
-      "VUKPU",
-      "POPNI",
-      "IVPEL",
-      "DOMRO",
-      "PANAS",
-      "OGRET",
-      "GAZAR",
-      "ESLUM",
-      "MAVGU",
-      "GAVAB",
-      "EVPAD"
-    ],
-    "commonRoute": "VADON → KUBEX",
-    "transitions": [
-      {
-        "fix": "PANAS",
-        "desc": "30 NM · via OPSAB → VUKPU → POPNI → IVPEL → DOMRO"
-      },
-      {
-        "fix": "MAVGU",
-        "desc": "32.77 NM · via OGRET → GAZAR → ESLUM"
-      },
-      {
-        "fix": "GAZAR",
-        "desc": "30.12 NM · via OGRET"
-      },
-      {
-        "fix": "EVPAD",
-        "desc": "8.85 NM · via OPSAB → VUKPU → POPNI → GAVAB"
-      }
-    ]
-  },
-  {
-    "id": "sid-torux2a",
-    "type": "SID",
-    "runway": "16",
-    "name": "TORUX 2A",
-    "category": "RNAV",
-    "chartKey": "CF01T",
-    "geometryKey": "SID|TORUX2A|16",
-    "notes": "",
-    "fixes": [
-      "KUMEV",
-      "DEVAD",
-      "CNF",
-      "CF054",
-      "TORUX",
-      "VAPUX",
-      "PABES",
-      "EDSUX",
-      "RORIP",
-      "GIMPO"
-    ],
-    "commonRoute": "KUMEV → DEVAD → CNF → CF054 → TORUX",
-    "transitions": [
-      {
-        "fix": "PABES",
-        "desc": "54.4 NM · via VAPUX"
-      },
-      {
-        "fix": "RORIP",
-        "desc": "55.74 NM · via EDSUX"
+        "desc": "7.14 NM · via MUKAN → TRIVI → CF076 → CF077"
       },
       {
         "fix": "GIMPO",
-        "desc": "22.89 NM"
+        "desc": "23.82 NM · via CF168 → CF078"
       }
     ]
   },
   {
-    "id": "sid-vasix1a",
+    "id": "sid-busup1c",
     "type": "SID",
     "runway": "16",
-    "name": "VASIX 1A",
+    "name": "BUSUP 1C",
     "category": "RNAV",
     "chartKey": "CF03I",
-    "geometryKey": "SID|VASIX1A|16",
+    "geometryKey": "SID|BUSUP1C|16",
     "notes": "",
     "fixes": [
-      "KUMEV",
-      "DEVAD",
-      "CNF",
-      "TISLO",
-      "PALIR",
-      "VASIX",
-      "OGMER",
-      "ANDEM",
-      "KOVED",
-      "DEUCA",
-      "UBREK",
-      "MIMIP"
+      "ENLUN",
+      "CF088",
+      "BUSUP",
+      "CF099",
+      "PABES",
+      "UBNAK",
+      "RORIP"
     ],
-    "commonRoute": "KUMEV → DEVAD → CNF → TISLO → PALIR → VASIX",
+    "commonRoute": "ENLUN → CF088 → BUSUP",
     "transitions": [
       {
-        "fix": "ANDEM",
-        "desc": "43.73 NM · via OGMER"
+        "fix": "PABES",
+        "desc": "47.88 NM · via CF099"
+      },
+      {
+        "fix": "RORIP",
+        "desc": "55.57 NM · via UBNAK"
+      }
+    ]
+  },
+  {
+    "id": "sid-ekuba1c",
+    "type": "SID",
+    "runway": "16",
+    "name": "EKUBA 1C",
+    "category": "RNAV",
+    "chartKey": "CF01T",
+    "geometryKey": "SID|EKUBA1C|16",
+    "notes": "",
+    "fixes": [
+      "CF126",
+      "CF127",
+      "CF124",
+      "EKUBA",
+      "CF129",
+      "MIMIP",
+      "CF131",
+      "ILTUP",
+      "DEUCA",
+      "OLEAR"
+    ],
+    "commonRoute": "CF126 → CF127 → CF124 → EKUBA",
+    "transitions": [
+      {
+        "fix": "MIMIP",
+        "desc": "10.57 NM · via CF129"
       },
       {
         "fix": "DEUCA",
-        "desc": "25.21 NM · via KOVED"
+        "desc": "34.65 NM · via CF131 → ILTUP"
       },
       {
-        "fix": "MIMIP",
-        "desc": "6.46 NM · via UBREK"
+        "fix": "OLEAR",
+        "desc": "65.41 NM · via CF131"
       }
     ]
   },
   {
-    "id": "sid-arpum1b",
+    "id": "sid-enlun1a",
     "type": "SID",
-    "runway": "34",
-    "name": "ARPUM 1B",
+    "runway": "16",
+    "name": "ENLUN 1A",
     "category": "RNAV",
-    "chartKey": "CF01W",
-    "geometryKey": "SID|ARPUM1B|34",
+    "chartKey": "CF01R",
+    "geometryKey": "SID|ENLUN1A|16",
     "notes": "",
     "fixes": [
-      "CNF",
-      "CF066",
-      "ARPUM",
-      "ILPIR",
-      "CF068",
-      "EVTEK",
-      "KADOR"
+      "ENLUN",
+      "CF088",
+      "BUSUP",
+      "CF099",
+      "PABES",
+      "CF186",
+      "CF094",
+      "ANSEM",
+      "CF092",
+      "CF093",
+      "EGBIG",
+      "CF089",
+      "TILTA",
+      "KADOR",
+      "CF143",
+      "CF111",
+      "MEXUS",
+      "UBNAK",
+      "RORIP"
     ],
-    "commonRoute": "CNF → CF066 → ARPUM",
+    "commonRoute": "ENLUN",
     "transitions": [
       {
-        "fix": "ILPIR",
-        "desc": "15.1 NM"
+        "fix": "PABES",
+        "desc": "47.88 NM · via CF088 → BUSUP → CF099"
       },
       {
-        "fix": "EVTEK",
-        "desc": "45.24 NM · via CF068"
+        "fix": "ANSEM",
+        "desc": "25.03 NM · via CF186 → CF094"
+      },
+      {
+        "fix": "EGBIG",
+        "desc": "28.5 NM · via CF092 → CF093"
       },
       {
         "fix": "KADOR",
-        "desc": "44.24 NM · via ILPIR"
+        "desc": "34.1 NM · via CF089 → TILTA"
+      },
+      {
+        "fix": "MEXUS",
+        "desc": "27.52 NM · via CF143 → CF111"
+      },
+      {
+        "fix": "RORIP",
+        "desc": "55.57 NM · via CF088 → BUSUP → UBNAK"
+      },
+      {
+        "fix": "TILTA",
+        "desc": "14.02 NM · via CF089"
       }
     ]
   },
   {
-    "id": "sid-gedad1b",
+    "id": "sid-kugut1c",
     "type": "SID",
-    "runway": "34",
-    "name": "GEDAD 1B",
+    "runway": "16",
+    "name": "KUGUT 1C",
     "category": "RNAV",
-    "chartKey": "CF01Y",
-    "geometryKey": "SID|GEDAD1B|34",
+    "chartKey": "CF03P",
+    "geometryKey": "SID|KUGUT1C|16",
     "notes": "",
     "fixes": [
-      "CNF",
-      "CF061",
-      "CF062",
-      "GEDAD",
-      "KOVED",
-      "DEUCA",
-      "NEKEG",
-      "MIMIP",
-      "MOTMA",
-      "ANDEM"
-    ],
-    "commonRoute": "CNF → CF061 → CF062 → GEDAD",
-    "transitions": [
-      {
-        "fix": "DEUCA",
-        "desc": "25.21 NM · via KOVED"
-      },
-      {
-        "fix": "MIMIP",
-        "desc": "7.3 NM · via NEKEG"
-      },
-      {
-        "fix": "ANDEM",
-        "desc": "42.98 NM · via MOTMA"
-      }
-    ]
-  },
-  {
-    "id": "sid-iraxo2b",
-    "type": "SID",
-    "runway": "34",
-    "name": "IRAXO 2B",
-    "category": "RNAV",
-    "chartKey": "CF01V",
-    "geometryKey": "SID|IRAXO2B|34",
-    "notes": "",
-    "fixes": [
-      "CNF",
-      "CF061",
-      "DEVAD",
-      "IRAXO",
-      "KUBEX",
-      "CF064",
-      "OPSAB",
-      "POPNI",
-      "IVPEL",
-      "DOMRO",
-      "PANAS",
+      "KUGUT",
+      "CF132",
+      "NEBUS",
       "GAZAR",
       "ESLUM",
-      "MAVGU",
-      "GAVAB",
-      "EVPAD"
+      "MAVGU"
     ],
-    "commonRoute": "CNF → CF061 → DEVAD → IRAXO",
+    "commonRoute": "KUGUT → CF132 → NEBUS",
     "transitions": [
       {
-        "fix": "PANAS",
-        "desc": "30 NM · via KUBEX → CF064 → OPSAB → POPNI → IVPEL → DOMRO"
+        "fix": "GAZAR",
+        "desc": "37.86 NM"
       },
       {
         "fix": "MAVGU",
         "desc": "32.77 NM · via GAZAR → ESLUM"
+      }
+    ]
+  },
+  {
+    "id": "sid-nebus1a",
+    "type": "SID",
+    "runway": "16",
+    "name": "NEBUS 1A",
+    "category": "RNAV",
+    "chartKey": "CF01S",
+    "geometryKey": "SID|NEBUS1A|16",
+    "notes": "",
+    "fixes": [
+      "VADON",
+      "CF079",
+      "NEBUS",
+      "LITUK",
+      "NICAR",
+      "UGULO",
+      "CF081",
+      "GAZAR",
+      "ESLUM",
+      "MAVGU"
+    ],
+    "commonRoute": "VADON → CF079 → NEBUS",
+    "transitions": [
+      {
+        "fix": "UGULO",
+        "desc": "34.42 NM · via LITUK → NICAR"
+      },
+      {
+        "fix": "MAVGU",
+        "desc": "32.77 NM · via CF081 → GAZAR → ESLUM"
       },
       {
         "fix": "GAZAR",
-        "desc": "40.02 NM"
-      },
-      {
-        "fix": "EVPAD",
-        "desc": "8.84 NM · via KUBEX → CF064 → OPSAB → POPNI → GAVAB"
+        "desc": "32.04 NM · ≥15000 ft · via CF081"
       }
     ]
   },
   {
-    "id": "sid-torux1b",
+    "id": "sid-arseb1d",
     "type": "SID",
     "runway": "34",
-    "name": "TORUX 1B",
+    "name": "ARSEB 1D",
     "category": "RNAV",
     "chartKey": "CF01X",
-    "geometryKey": "SID|TORUX1B|34",
+    "geometryKey": "SID|ARSEB1D|34",
     "notes": "",
     "fixes": [
-      "CNF",
-      "TORUX",
-      "VAPUX",
-      "PABES",
-      "EDSUX",
+      "CF098",
+      "ARSEB",
+      "CF101",
       "RORIP",
-      "GIMPO"
+      "UBNAK",
+      "PABES"
     ],
-    "commonRoute": "CNF → TORUX",
+    "commonRoute": "CF098 → ARSEB",
+    "transitions": [
+      {
+        "fix": "RORIP",
+        "desc": "52.19 NM · via CF101"
+      },
+      {
+        "fix": "PABES",
+        "desc": "49.12 NM · via UBNAK"
+      }
+    ]
+  },
+  {
+    "id": "sid-islex1b",
+    "type": "SID",
+    "runway": "34",
+    "name": "ISLEX 1B",
+    "category": "RNAV",
+    "chartKey": "CF01W",
+    "geometryKey": "SID|ISLEX1B|34",
+    "notes": "",
+    "fixes": [
+      "ISLEX",
+      "CF123",
+      "CF099",
+      "PABES",
+      "CF184",
+      "CF163",
+      "ANSEM",
+      "CF183",
+      "CF114",
+      "EGBIG",
+      "CF182",
+      "BUTAM",
+      "KADOR",
+      "CF109",
+      "CF111",
+      "MEXUS"
+    ],
+    "commonRoute": "ISLEX",
     "transitions": [
       {
         "fix": "PABES",
-        "desc": "54.4 NM · via VAPUX"
+        "desc": "47.88 NM · via CF123 → CF099"
       },
       {
-        "fix": "RORIP",
-        "desc": "55.74 NM · via EDSUX"
+        "fix": "ANSEM",
+        "desc": "24.16 NM · via CF184 → CF163"
       },
       {
-        "fix": "GIMPO",
-        "desc": "22.89 NM"
+        "fix": "EGBIG",
+        "desc": "28.22 NM · via CF183 → CF114"
+      },
+      {
+        "fix": "KADOR",
+        "desc": "34.74 NM · via CF182 → BUTAM"
+      },
+      {
+        "fix": "MEXUS",
+        "desc": "27.52 NM · via CF109 → CF111"
       }
     ]
   },
   {
-    "id": "star-along1a",
+    "id": "sid-isrug1b",
+    "type": "SID",
+    "runway": "34",
+    "name": "ISRUG 1B",
+    "category": "RNAV",
+    "chartKey": "CF03Q",
+    "geometryKey": "SID|ISRUG1B|34",
+    "notes": "",
+    "fixes": [
+      "CF098",
+      "ISRUG",
+      "CF103",
+      "RORIP",
+      "GIMPO"
+    ],
+    "commonRoute": "CF098 → ISRUG",
+    "transitions": [
+      {
+        "fix": "RORIP",
+        "desc": "53.55 NM · via CF103"
+      },
+      {
+        "fix": "GIMPO",
+        "desc": "21.14 NM"
+      }
+    ]
+  },
+  {
+    "id": "sid-mukan1b",
+    "type": "SID",
+    "runway": "34",
+    "name": "MUKAN 1B",
+    "category": "RNAV",
+    "chartKey": "CF01Y",
+    "geometryKey": "SID|MUKAN1B|34",
+    "notes": "",
+    "fixes": [
+      "CF104",
+      "MUKAN",
+      "EGLEP",
+      "CF073",
+      "LOGUP",
+      "DEUCA",
+      "CF107",
+      "CF077",
+      "MIMIP",
+      "CF106",
+      "CF003",
+      "ILTUP",
+      "OLEAR"
+    ],
+    "commonRoute": "CF104 → MUKAN",
+    "transitions": [
+      {
+        "fix": "DEUCA",
+        "desc": "21.55 NM · via EGLEP → CF073 → LOGUP"
+      },
+      {
+        "fix": "MIMIP",
+        "desc": "7.14 NM · via CF107 → CF077"
+      },
+      {
+        "fix": "OLEAR",
+        "desc": "56.15 NM · via CF106 → CF003 → ILTUP"
+      }
+    ]
+  },
+  {
+    "id": "sid-optiv1b",
+    "type": "SID",
+    "runway": "34",
+    "name": "OPTIV 1B",
+    "category": "RNAV",
+    "chartKey": "CF01V",
+    "geometryKey": "SID|OPTIV1B|34",
+    "notes": "",
+    "fixes": [
+      "CF102",
+      "OPTIV",
+      "CF164",
+      "MUGIV",
+      "GELOR",
+      "UGVUS",
+      "GAZAR",
+      "CF112",
+      "CF113",
+      "NEBUS",
+      "LITUK",
+      "NICAR",
+      "UGULO",
+      "ESLUM",
+      "MAVGU"
+    ],
+    "commonRoute": "CF102 → OPTIV",
+    "transitions": [
+      {
+        "fix": "GAZAR",
+        "desc": "11.55 NM · via CF164 → MUGIV → GELOR → UGVUS"
+      },
+      {
+        "fix": "UGULO",
+        "desc": "34.42 NM · via CF112 → CF113 → NEBUS → LITUK → NICAR"
+      },
+      {
+        "fix": "MAVGU",
+        "desc": "32.77 NM · via CF164 → MUGIV → GELOR → UGVUS → GAZAR → ESLUM"
+      }
+    ]
+  },
+  {
+    "id": "star-aport1a",
     "type": "STAR",
     "runway": "16",
-    "name": "ALONG 1A",
+    "name": "APORT 1A",
+    "category": "RNAV",
+    "chartKey": "CF01M",
+    "geometryKey": "STAR|APORT1A|16",
+    "notes": "",
+    "fixes": [
+      "AROVA",
+      "KIBAP",
+      "APORT",
+      "CF119",
+      "CF001",
+      "CF153"
+    ],
+    "entryFixes": [
+      "AROVA",
+      "KIBAP"
+    ],
+    "route": null,
+    "iaf": "CF153"
+  },
+  {
+    "id": "star-bogup1a",
+    "type": "STAR",
+    "runway": "16",
+    "name": "BOGUP 1A",
+    "category": "RNAV",
+    "chartKey": "CF01J",
+    "geometryKey": "STAR|BOGUP1A|16",
+    "notes": "",
+    "fixes": [
+      "VULAD",
+      "BOGUP",
+      "REINA",
+      "GEVMI",
+      "LUVSU",
+      "NITGI",
+      "CF159",
+      "CF161",
+      "CF137",
+      "OSOMI"
+    ],
+    "entryFixes": [
+      "VULAD",
+      "REINA",
+      "GEVMI",
+      "NITGI"
+    ],
+    "route": null,
+    "iaf": "OSOMI"
+  },
+  {
+    "id": "star-kublu1a",
+    "type": "STAR",
+    "runway": "16",
+    "name": "KUBLU 1A",
     "category": "RNAV",
     "chartKey": "CF01K",
-    "geometryKey": "STAR|ALONG1A|16",
+    "geometryKey": "STAR|KUBLU1A|16",
     "notes": "",
     "fixes": [
       "OPTEB",
-      "ALONG",
+      "KUBLU",
       "ISNEM",
       "USVOL",
-      "CF033",
+      "CF167",
+      "CF158",
       "AKPUV"
     ],
     "entryFixes": [
@@ -367,110 +511,123 @@
       "USVOL"
     ],
     "route": null,
-    "iaf": "ALONG"
+    "iaf": "AKPUV"
   },
   {
-    "id": "star-ensig1a",
+    "id": "star-kugut2a",
     "type": "STAR",
     "runway": "16",
-    "name": "ENSIG 1A",
-    "category": "RNAV",
-    "chartKey": "CF01J",
-    "geometryKey": "STAR|ENSIG1A|16",
-    "notes": "",
-    "fixes": [
-      "VULAD",
-      "ENSIG",
-      "REINA",
-      "GEVMI",
-      "EKINU",
-      "CF009",
-      "CF008",
-      "CF007",
-      "CF006",
-      "OSOMI"
-    ],
-    "entryFixes": [
-      "VULAD",
-      "REINA",
-      "GEVMI"
-    ],
-    "route": null,
-    "iaf": "OSOMI"
-  },
-  {
-    "id": "star-kugut1a",
-    "type": "STAR",
-    "runway": "16",
-    "name": "KUGUT 1A",
+    "name": "KUGUT 2A",
     "category": "RNAV",
     "chartKey": "CF01L",
-    "geometryKey": "STAR|KUGUT1A|16",
+    "geometryKey": "STAR|KUGUT2A|16",
     "notes": "",
     "fixes": [
-      "NIPDA",
-      "CF041",
-      "CF038",
-      "KUGUT",
-      "PULKU",
       "TOKUR",
       "CF036",
       "KIMUS",
-      "CF039",
-      "AKPUV"
+      "KUGUT",
+      "NIPDA",
+      "CF162",
+      "CF156",
+      "CF172"
     ],
     "entryFixes": [
-      "NIPDA",
-      "PULKU",
-      "TOKUR"
+      "TOKUR",
+      "NIPDA"
     ],
     "route": null,
     "iaf": "KUGUT"
   },
   {
-    "id": "star-sinix1a",
+    "id": "star-bogup1b",
     "type": "STAR",
-    "runway": "16",
-    "name": "SINIX 1A",
+    "runway": "34",
+    "name": "BOGUP 1B",
     "category": "RNAV",
-    "chartKey": "CF01M",
-    "geometryKey": "STAR|SINIX1A|16",
+    "chartKey": "CF01Q",
+    "geometryKey": "STAR|BOGUP1B|34",
+    "notes": "",
+    "fixes": [
+      "VULAD",
+      "BOGUP",
+      "REINA",
+      "GEVMI",
+      "LUVSU",
+      "NITGI",
+      "CF137",
+      "CF136",
+      "AKPUV",
+      "CF169",
+      "CF134",
+      "CF199"
+    ],
+    "entryFixes": [
+      "VULAD",
+      "REINA",
+      "GEVMI",
+      "NITGI"
+    ],
+    "route": null,
+    "iaf": "CF199"
+  },
+  {
+    "id": "star-kimus2b",
+    "type": "STAR",
+    "runway": "34",
+    "name": "KIMUS 2B",
+    "category": "RNAV",
+    "chartKey": "CF01N",
+    "geometryKey": "STAR|KIMUS2B|34",
     "notes": "",
     "fixes": [
       "AROVA",
       "KIBAP",
-      "SINIX",
-      "EVSEL",
-      "CF072",
-      "CF071",
-      "CF013",
-      "TISLO"
+      "APORT",
+      "CF151",
+      "CF149",
+      "CF148",
+      "CF146",
+      "CF144",
+      "KIMUS",
+      "TOKUR",
+      "CF036",
+      "CF147",
+      "NIPDA",
+      "CF142",
+      "CF037",
+      "CF047",
+      "VADON"
     ],
     "entryFixes": [
       "AROVA",
-      "KIBAP"
+      "KIBAP",
+      "TOKUR",
+      "NIPDA"
     ],
     "route": null,
-    "iaf": "TISLO"
+    "iaf": "KIMUS"
   },
   {
-    "id": "star-along1b",
+    "id": "star-kublu1b",
     "type": "STAR",
     "runway": "34",
-    "name": "ALONG 1B",
+    "name": "KUBLU 1B",
     "category": "RNAV",
     "chartKey": "CF01O",
-    "geometryKey": "STAR|ALONG1B|34",
+    "geometryKey": "STAR|KUBLU1B|34",
     "notes": "",
     "fixes": [
       "ISNEM",
-      "ALONG",
+      "KUBLU",
       "USVOL",
       "OPTEB",
-      "CF033",
+      "CF141",
+      "CF138",
       "AKPUV",
-      "CF039",
-      "KUGUT"
+      "CF169",
+      "CF134",
+      "CF199"
     ],
     "entryFixes": [
       "ISNEM",
@@ -478,92 +635,6 @@
       "OPTEB"
     ],
     "route": null,
-    "iaf": "KUGUT"
-  },
-  {
-    "id": "star-ensig1b",
-    "type": "STAR",
-    "runway": "34",
-    "name": "ENSIG 1B",
-    "category": "RNAV",
-    "chartKey": "CF01Q",
-    "geometryKey": "STAR|ENSIG1B|34",
-    "notes": "",
-    "fixes": [
-      "VULAD",
-      "ENSIG",
-      "REINA",
-      "GEVMI",
-      "EKINU",
-      "CF009",
-      "CF008",
-      "AKPUV",
-      "CF039",
-      "KUGUT"
-    ],
-    "entryFixes": [
-      "VULAD",
-      "REINA",
-      "GEVMI"
-    ],
-    "route": null,
-    "iaf": "KUGUT"
-  },
-  {
-    "id": "star-kimus1b",
-    "type": "STAR",
-    "runway": "34",
-    "name": "KIMUS 1B",
-    "category": "RNAV",
-    "chartKey": "CF01N",
-    "geometryKey": "STAR|KIMUS1B|34",
-    "notes": "",
-    "fixes": [
-      "NIPDA",
-      "CF037",
-      "KIMUS",
-      "PULKU",
-      "TOKUR",
-      "CF036",
-      "CF044",
-      "OPSAB",
-      "CF046",
-      "CF047",
-      "VADON"
-    ],
-    "entryFixes": [
-      "NIPDA",
-      "PULKU",
-      "TOKUR"
-    ],
-    "route": null,
-    "iaf": "KIMUS"
-  },
-  {
-    "id": "star-sinix1b",
-    "type": "STAR",
-    "runway": "34",
-    "name": "SINIX 1B",
-    "category": "RNAV",
-    "chartKey": "CF01P",
-    "geometryKey": "STAR|SINIX1B|34",
-    "notes": "",
-    "fixes": [
-      "AROVA",
-      "KIBAP",
-      "SINIX",
-      "CF051",
-      "EVSEL",
-      "CF072",
-      "CF048",
-      "CF039",
-      "KUGUT"
-    ],
-    "entryFixes": [
-      "AROVA",
-      "KIBAP"
-    ],
-    "route": null,
-    "iaf": "KUGUT"
+    "iaf": "CF199"
   }
 ]

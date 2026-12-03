@@ -172,7 +172,18 @@ console.log(
 
 const metaPath = path.join(contentDir, "meta.json");
 if (fs.existsSync(metaPath)) {
-  console.log(`${icao}: meta.json já existe — preservado.`);
+  // Everything hand-written stays; only the cycle follows the charts, so the
+  // app does not keep announcing the AIRAC the aerodrome was first added in.
+  const meta = JSON.parse(fs.readFileSync(metaPath, "utf-8")) as AirportMeta;
+  const newest = [...charts].sort((a, b) => b.date.localeCompare(a.date))[0];
+  if (newest && (meta.airac.cycle !== newest.amdt || meta.airac.effective !== newest.date)) {
+    const before = meta.airac.cycle;
+    meta.airac = { ...meta.airac, cycle: newest.amdt, effective: newest.date, checkedAt: today() };
+    fs.writeFileSync(metaPath, JSON.stringify(meta, null, 2) + "\n");
+    console.log(`${icao}: meta.json preservado; AIRAC ${before} → ${newest.amdt}.`);
+  } else {
+    console.log(`${icao}: meta.json já existe — preservado.`);
+  }
 } else {
   const rotaer = await fetchRotaer(icao);
   // Charts are re-issued per cycle; the newest one carries the current AIRAC.

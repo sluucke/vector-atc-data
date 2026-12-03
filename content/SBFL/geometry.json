@@ -1,6 +1,6 @@
 {
   "icao": "SBFL",
-  "syncedAt": "2026-11-12",
+  "syncedAt": "2026-12-03",
   "fixes": {
     "ANDUT": {
       "lat": -27.848794444444444,
@@ -710,6 +710,342 @@
         ]
       }
     },
+    "IAC|ILSX|14": {
+      "title": "IAC ILS X RWY 14",
+      "chartKey": "FL00P",
+      "transitions": {
+        "APCH": [
+          {
+            "seq": 10,
+            "fix": "MUKAL",
+            "pathTerminator": "IF",
+            "altitude": "+5100",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 10,
+            "fix": "DIMOG",
+            "pathTerminator": "IF",
+            "altitude": "+5000",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 10,
+            "fix": "ILRUK",
+            "pathTerminator": "IF",
+            "altitude": "+5700",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 20,
+            "fix": "ISASI",
+            "pathTerminator": "TF",
+            "altitude": "+3000",
+            "distance": 6.01,
+            "course": 121.5
+          },
+          {
+            "seq": 20,
+            "fix": "ISASI",
+            "pathTerminator": "TF",
+            "altitude": "+3000",
+            "distance": 6.03,
+            "course": 211.16
+          },
+          {
+            "seq": 20,
+            "fix": "ISASI",
+            "pathTerminator": "TF",
+            "altitude": "+3000",
+            "distance": 5.97,
+            "course": 31.22
+          }
+        ],
+        "FINAL": [
+          {
+            "seq": 10,
+            "fix": "ISASI",
+            "pathTerminator": "IF",
+            "altitude": "+3000",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 20,
+            "fix": "IBDOD",
+            "pathTerminator": "TF",
+            "altitude": "+2200",
+            "distance": 2.5,
+            "course": 121.08
+          },
+          {
+            "seq": 30,
+            "fix": "ESKEG",
+            "pathTerminator": "TF",
+            "altitude": "+2000",
+            "distance": 1.5,
+            "course": 121.06
+          },
+          {
+            "seq": 40,
+            "fix": "RWY14",
+            "pathTerminator": "CF",
+            "altitude": null,
+            "distance": 6,
+            "course": 121.18
+          }
+        ],
+        "MA": [
+          {
+            "seq": 10,
+            "fix": "MATSA",
+            "pathTerminator": "TF",
+            "altitude": "+4000",
+            "distance": 17.24,
+            "course": 121.19
+          },
+          {
+            "seq": 20,
+            "fix": "MATSA",
+            "pathTerminator": "HM",
+            "altitude": "+4000",
+            "distance": null,
+            "course": 301.06
+          }
+        ]
+      }
+    },
+    "IAC|ILSZorLOCZ|14": {
+      "title": "IAC ILS Z or LOC Z RWY 14",
+      "chartKey": "FL01U",
+      "transitions": {
+        "APCH": [
+          {
+            "seq": 10,
+            "fix": "DIMOG",
+            "pathTerminator": "IF",
+            "altitude": "+5000",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 10,
+            "fix": "ILRUK",
+            "pathTerminator": "IF",
+            "altitude": "+5700",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 10,
+            "fix": "MUKAL",
+            "pathTerminator": "IF",
+            "altitude": "+5100",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 20,
+            "fix": "FLN03",
+            "pathTerminator": "AF",
+            "altitude": "+3000",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 20,
+            "fix": "FLN04",
+            "pathTerminator": "AF",
+            "altitude": "+3000",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 20,
+            "fix": "ISASI",
+            "pathTerminator": "CF",
+            "altitude": "+3000",
+            "distance": 6.01,
+            "course": 121.02
+          },
+          {
+            "seq": 30,
+            "fix": "ISASI",
+            "pathTerminator": "CF",
+            "altitude": "+3000",
+            "distance": 1.54,
+            "course": 121.02
+          },
+          {
+            "seq": 30,
+            "fix": "ISASI",
+            "pathTerminator": "CF",
+            "altitude": "+3000",
+            "distance": 1.61,
+            "course": 121.02
+          }
+        ],
+        "FINAL": [
+          {
+            "seq": 10,
+            "fix": "ISASI",
+            "pathTerminator": "IF",
+            "altitude": "+3000",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 20,
+            "fix": "IBDOD",
+            "pathTerminator": "CF",
+            "altitude": "+2200",
+            "distance": 2.5,
+            "course": 121.03
+          },
+          {
+            "seq": 30,
+            "fix": "ESKEG",
+            "pathTerminator": "CF",
+            "altitude": "+2000",
+            "distance": 1.5,
+            "course": 121.03
+          },
+          {
+            "seq": 40,
+            "fix": "FLN07",
+            "pathTerminator": "CF",
+            "altitude": "+1360",
+            "distance": 2,
+            "course": 120.98
+          },
+          {
+            "seq": 50,
+            "fix": "FLN08",
+            "pathTerminator": "CF",
+            "altitude": null,
+            "distance": 1.7,
+            "course": 121.19
+          },
+          {
+            "seq": 50,
+            "fix": "RWY14",
+            "pathTerminator": "CF",
+            "altitude": null,
+            "distance": 2.3,
+            "course": 121.18
+          }
+        ],
+        "MA": [
+          {
+            "seq": 10,
+            "fix": "MATSA",
+            "pathTerminator": "CF",
+            "altitude": "+4000",
+            "distance": null,
+            "course": 121.47
+          },
+          {
+            "seq": 20,
+            "fix": "MATSA",
+            "pathTerminator": "HM",
+            "altitude": "+4000",
+            "distance": null,
+            "course": 301.47
+          }
+        ]
+      }
+    },
+    "STAR|DADMO1A|14": {
+      "title": "STAR RNAV DADMO 1A RWY 14",
+      "chartKey": "FL01Z",
+      "transitions": {
+        "DADMO": [
+          {
+            "seq": 10,
+            "fix": "DADMO",
+            "pathTerminator": "IF",
+            "altitude": null,
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 20,
+            "fix": "FL931",
+            "pathTerminator": "TF",
+            "altitude": null,
+            "distance": 30.25,
+            "course": null
+          },
+          {
+            "seq": 30,
+            "fix": "FL932",
+            "pathTerminator": "TF",
+            "altitude": "+7000",
+            "distance": 11.97,
+            "course": null
+          },
+          {
+            "seq": 40,
+            "fix": "FL933",
+            "pathTerminator": "TF",
+            "altitude": "-8000",
+            "distance": 12.37,
+            "course": null
+          },
+          {
+            "seq": 50,
+            "fix": "ILRUK",
+            "pathTerminator": "TF",
+            "altitude": "+5700",
+            "distance": 13.48,
+            "course": null
+          }
+        ]
+      }
+    },
+    "STAR|VAPAP1A|14": {
+      "title": "STAR RNAV VAPAP 1A RWY 14",
+      "chartKey": "FL01Z",
+      "transitions": {
+        "VAPAP": [
+          {
+            "seq": 10,
+            "fix": "VAPAP",
+            "pathTerminator": "IF",
+            "altitude": null,
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 20,
+            "fix": "FL934",
+            "pathTerminator": "TF",
+            "altitude": "-16000",
+            "distance": 26.82,
+            "course": null
+          },
+          {
+            "seq": 30,
+            "fix": "FL936",
+            "pathTerminator": "TF",
+            "altitude": "+5400",
+            "distance": 18.54,
+            "course": null
+          },
+          {
+            "seq": 40,
+            "fix": "MUKAL",
+            "pathTerminator": "TF",
+            "altitude": "+5100",
+            "distance": 23.81,
+            "course": null
+          }
+        ]
+      }
+    },
     "STAR|EDREX1A|14": {
       "title": "STAR RNAV EDREX 1A RWY 14",
       "chartKey": "FL01Y",
@@ -1038,250 +1374,214 @@
         ]
       }
     },
-    "IAC|ILSZorLOCZ|14": {
-      "title": "IAC ILS Z or LOC Z RWY 14",
-      "chartKey": "FL01U",
+    "SID|MIGAK1A|14": {
+      "title": "SID RNAV MIGAK 1A RWY 14",
+      "chartKey": "FL02C",
       "transitions": {
-        "APCH": [
+        "RWY": [
           {
             "seq": 10,
-            "fix": "DIMOG",
-            "pathTerminator": "IF",
-            "altitude": "+5000",
+            "fix": null,
+            "pathTerminator": "CA",
+            "altitude": "+2000",
             "distance": null,
-            "course": null
+            "course": 121.12
           },
           {
+            "seq": 20,
+            "fix": "MIGAK",
+            "pathTerminator": "DF",
+            "altitude": "+5700",
+            "distance": null,
+            "course": null
+          }
+        ],
+        "UGREV": [
+          {
             "seq": 10,
-            "fix": "ILRUK",
+            "fix": "MIGAK",
             "pathTerminator": "IF",
             "altitude": "+5700",
             "distance": null,
             "course": null
           },
           {
-            "seq": 10,
-            "fix": "MUKAL",
-            "pathTerminator": "IF",
-            "altitude": "+5100",
-            "distance": null,
-            "course": null
-          },
-          {
             "seq": 20,
-            "fix": "FLN03",
-            "pathTerminator": "AF",
-            "altitude": "+3000",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 20,
-            "fix": "FLN04",
-            "pathTerminator": "AF",
-            "altitude": "+3000",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 20,
-            "fix": "ISASI",
-            "pathTerminator": "CF",
-            "altitude": "+3000",
-            "distance": 6.01,
-            "course": 121.02
-          },
-          {
-            "seq": 30,
-            "fix": "ISASI",
-            "pathTerminator": "CF",
-            "altitude": "+3000",
-            "distance": 1.54,
-            "course": 121.02
-          },
-          {
-            "seq": 30,
-            "fix": "ISASI",
-            "pathTerminator": "CF",
-            "altitude": "+3000",
-            "distance": 1.61,
-            "course": 121.02
+            "fix": "UGREV",
+            "pathTerminator": "TF",
+            "altitude": null,
+            "distance": 30.05,
+            "course": 226.96
           }
         ],
-        "FINAL": [
+        "NESMI": [
           {
             "seq": 10,
-            "fix": "ISASI",
+            "fix": "MIGAK",
             "pathTerminator": "IF",
-            "altitude": "+3000",
+            "altitude": "+5700",
             "distance": null,
             "course": null
           },
           {
             "seq": 20,
-            "fix": "IBDOD",
-            "pathTerminator": "CF",
-            "altitude": "+2200",
-            "distance": 2.5,
-            "course": 121.03
+            "fix": "FL913",
+            "pathTerminator": "TF",
+            "altitude": "+9000",
+            "distance": 13.23,
+            "course": 292.17
           },
           {
             "seq": 30,
-            "fix": "ESKEG",
-            "pathTerminator": "CF",
-            "altitude": "+2000",
-            "distance": 1.5,
-            "course": 121.03
+            "fix": "FL914",
+            "pathTerminator": "TF",
+            "altitude": null,
+            "distance": 10.83,
+            "course": 292.25
           },
           {
             "seq": 40,
-            "fix": "FLN07",
-            "pathTerminator": "CF",
-            "altitude": "+1360",
-            "distance": 2,
-            "course": 120.98
+            "fix": "FL916",
+            "pathTerminator": "TF",
+            "altitude": null,
+            "distance": 49.18,
+            "course": 278.26
           },
           {
             "seq": 50,
-            "fix": "FLN08",
-            "pathTerminator": "CF",
+            "fix": "NESMI",
+            "pathTerminator": "TF",
             "altitude": null,
-            "distance": 1.7,
-            "course": 121.19
-          },
-          {
-            "seq": 50,
-            "fix": "RWY14",
-            "pathTerminator": "CF",
-            "altitude": null,
-            "distance": 2.3,
-            "course": 121.18
-          }
-        ],
-        "MA": [
-          {
-            "seq": 10,
-            "fix": "MATSA",
-            "pathTerminator": "CF",
-            "altitude": "+4000",
-            "distance": null,
-            "course": 121.47
-          },
-          {
-            "seq": 20,
-            "fix": "MATSA",
-            "pathTerminator": "HM",
-            "altitude": "+4000",
-            "distance": null,
-            "course": 301.47
+            "distance": 41.21,
+            "course": 286.71
           }
         ]
       }
     },
-    "IAC|ILSX|14": {
-      "title": "IAC ILS X RWY 14",
-      "chartKey": "FL00P",
+    "SID|PUNOD4A|14": {
+      "title": "SID RNAV PUNOD 4A RWY 14",
+      "chartKey": "FL02D",
       "transitions": {
-        "APCH": [
+        "RWY": [
           {
             "seq": 10,
-            "fix": "MUKAL",
-            "pathTerminator": "IF",
-            "altitude": "+5100",
+            "fix": null,
+            "pathTerminator": "CA",
+            "altitude": "+2000",
             "distance": null,
-            "course": null
-          },
-          {
-            "seq": 10,
-            "fix": "DIMOG",
-            "pathTerminator": "IF",
-            "altitude": "+5000",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 10,
-            "fix": "ILRUK",
-            "pathTerminator": "IF",
-            "altitude": "+5700",
-            "distance": null,
-            "course": null
+            "course": 121.12
           },
           {
             "seq": 20,
-            "fix": "ISASI",
-            "pathTerminator": "TF",
-            "altitude": "+3000",
-            "distance": 6.01,
-            "course": 121.5
-          },
-          {
-            "seq": 20,
-            "fix": "ISASI",
-            "pathTerminator": "TF",
-            "altitude": "+3000",
-            "distance": 6.03,
-            "course": 211.16
-          },
-          {
-            "seq": 20,
-            "fix": "ISASI",
-            "pathTerminator": "TF",
-            "altitude": "+3000",
-            "distance": 5.97,
-            "course": 31.22
+            "fix": "PUNOD",
+            "pathTerminator": "DF",
+            "altitude": "-6000",
+            "distance": null,
+            "course": null
           }
         ],
-        "FINAL": [
+        "EGDED": [
           {
             "seq": 10,
-            "fix": "ISASI",
+            "fix": "PUNOD",
             "pathTerminator": "IF",
-            "altitude": "+3000",
+            "altitude": "-6000",
             "distance": null,
             "course": null
           },
           {
             "seq": 20,
-            "fix": "IBDOD",
+            "fix": "FL976",
             "pathTerminator": "TF",
-            "altitude": "+2200",
-            "distance": 2.5,
-            "course": 121.08
+            "altitude": null,
+            "distance": 43.05,
+            "course": 55.36
           },
           {
             "seq": 30,
-            "fix": "ESKEG",
+            "fix": "EGDED",
             "pathTerminator": "TF",
-            "altitude": "+2000",
-            "distance": 1.5,
-            "course": 121.06
-          },
-          {
-            "seq": 40,
-            "fix": "RWY14",
-            "pathTerminator": "CF",
             "altitude": null,
-            "distance": 6,
-            "course": 121.18
+            "distance": 25.58,
+            "course": 54.09
           }
         ],
-        "MA": [
+        "ENSUG": [
           {
             "seq": 10,
-            "fix": "MATSA",
-            "pathTerminator": "TF",
-            "altitude": "+4000",
-            "distance": 17.24,
-            "course": 121.19
+            "fix": "PUNOD",
+            "pathTerminator": "IF",
+            "altitude": "-6000",
+            "distance": null,
+            "course": null
           },
           {
             "seq": 20,
-            "fix": "MATSA",
-            "pathTerminator": "HM",
-            "altitude": "+4000",
+            "fix": "FL911",
+            "pathTerminator": "TF",
+            "altitude": "+12000",
+            "distance": 18.91,
+            "course": 350.83
+          },
+          {
+            "seq": 30,
+            "fix": "ENSUG",
+            "pathTerminator": "TF",
+            "altitude": null,
+            "distance": 68.93,
+            "course": 345.66
+          }
+        ],
+        "UBROS": [
+          {
+            "seq": 10,
+            "fix": "PUNOD",
+            "pathTerminator": "IF",
+            "altitude": "-6000",
             "distance": null,
-            "course": 301.06
+            "course": null
+          },
+          {
+            "seq": 20,
+            "fix": "FL912",
+            "pathTerminator": "TF",
+            "altitude": "+15000",
+            "distance": 41.59,
+            "course": 21.62
+          },
+          {
+            "seq": 30,
+            "fix": "UBROS",
+            "pathTerminator": "TF",
+            "altitude": null,
+            "distance": 49.79,
+            "course": 21.43
+          }
+        ],
+        "ILVOR": [
+          {
+            "seq": 10,
+            "fix": "PUNOD",
+            "pathTerminator": "IF",
+            "altitude": "-6000",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 20,
+            "fix": "FL911",
+            "pathTerminator": "TF",
+            "altitude": "+12000",
+            "distance": 18.91,
+            "course": 350.83
+          },
+          {
+            "seq": 30,
+            "fix": "ILVOR",
+            "pathTerminator": "TF",
+            "altitude": null,
+            "distance": 49.74,
+            "course": 350.82
           }
         ]
       }
@@ -1518,90 +1818,126 @@
         ]
       }
     },
-    "STAR|DADMO1A|14": {
-      "title": "STAR RNAV DADMO 1A RWY 14",
-      "chartKey": "FL01Z",
+    "IAC|VORY|32": {
+      "title": "IAC VOR Y RWY 32",
+      "chartKey": "FL00T",
       "transitions": {
-        "DADMO": [
+        "APCH": [
           {
             "seq": 10,
-            "fix": "DADMO",
+            "fix": "MATSA",
             "pathTerminator": "IF",
-            "altitude": null,
+            "altitude": "+4000",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 10,
+            "fix": "EPKON",
+            "pathTerminator": "IF",
+            "altitude": "+4000",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 10,
+            "fix": "ANDUT",
+            "pathTerminator": "IF",
+            "altitude": "+4000",
             "distance": null,
             "course": null
           },
           {
             "seq": 20,
-            "fix": "FL931",
-            "pathTerminator": "TF",
-            "altitude": null,
-            "distance": 30.25,
+            "fix": "ATEVU",
+            "pathTerminator": "CF",
+            "altitude": "+2500",
+            "distance": 6,
+            "course": 301.39
+          },
+          {
+            "seq": 20,
+            "fix": "FL966",
+            "pathTerminator": "AF",
+            "altitude": "+2500",
+            "distance": null,
+            "course": null
+          },
+          {
+            "seq": 20,
+            "fix": "FL967",
+            "pathTerminator": "AF",
+            "altitude": "+2500",
+            "distance": null,
             "course": null
           },
           {
             "seq": 30,
-            "fix": "FL932",
-            "pathTerminator": "TF",
-            "altitude": "+7000",
-            "distance": 11.97,
-            "course": null
+            "fix": "ATEVU",
+            "pathTerminator": "CF",
+            "altitude": "+2500",
+            "distance": null,
+            "course": 301.39
           },
           {
-            "seq": 40,
-            "fix": "FL933",
-            "pathTerminator": "TF",
-            "altitude": "-8000",
-            "distance": 12.37,
-            "course": null
-          },
-          {
-            "seq": 50,
-            "fix": "ILRUK",
-            "pathTerminator": "TF",
-            "altitude": "+5700",
-            "distance": 13.48,
-            "course": null
+            "seq": 30,
+            "fix": "ATEVU",
+            "pathTerminator": "CF",
+            "altitude": "+2500",
+            "distance": null,
+            "course": 301.39
           }
-        ]
-      }
-    },
-    "STAR|VAPAP1A|14": {
-      "title": "STAR RNAV VAPAP 1A RWY 14",
-      "chartKey": "FL01Z",
-      "transitions": {
-        "VAPAP": [
+        ],
+        "FINAL": [
           {
             "seq": 10,
-            "fix": "VAPAP",
+            "fix": "ATEVU",
             "pathTerminator": "IF",
-            "altitude": null,
+            "altitude": "+2500",
             "distance": null,
             "course": null
           },
           {
             "seq": 20,
-            "fix": "FL934",
-            "pathTerminator": "TF",
-            "altitude": "-16000",
-            "distance": 26.82,
-            "course": null
+            "fix": "DAKRU",
+            "pathTerminator": "CF",
+            "altitude": null,
+            "distance": 5,
+            "course": 301.43
           },
           {
             "seq": 30,
-            "fix": "FL936",
-            "pathTerminator": "TF",
-            "altitude": "+5400",
-            "distance": 18.54,
-            "course": null
+            "fix": "FL015",
+            "pathTerminator": "CF",
+            "altitude": "+810",
+            "distance": 2.6,
+            "course": 301.45
           },
           {
             "seq": 40,
-            "fix": "MUKAL",
-            "pathTerminator": "TF",
-            "altitude": "+5100",
-            "distance": 23.81,
-            "course": null
+            "fix": "FL002",
+            "pathTerminator": "CF",
+            "altitude": null,
+            "distance": 2.34,
+            "course": 301.46
+          }
+        ],
+        "MA": [
+          {
+            "seq": 10,
+            "fix": "SUDBA",
+            "pathTerminator": "CF",
+            "altitude": "+6000",
+            "distance": 28.43,
+            "course": 301.39
+          },
+          {
+            "seq": 20,
+            "fix": "SUDBA",
+            "pathTerminator": "HM",
+            "altitude": "+6000",
+            "distance": null,
+            "course": 121.37
           }
         ]
       }
@@ -1734,342 +2070,6 @@
             "altitude": "+4000",
             "distance": null,
             "course": 301.35
-          }
-        ]
-      }
-    },
-    "SID|PUNOD4A|14": {
-      "title": "SID RNAV PUNOD 4A RWY 14",
-      "chartKey": "FL02D",
-      "transitions": {
-        "RWY": [
-          {
-            "seq": 10,
-            "fix": null,
-            "pathTerminator": "CA",
-            "altitude": "+2000",
-            "distance": null,
-            "course": 121.12
-          },
-          {
-            "seq": 20,
-            "fix": "PUNOD",
-            "pathTerminator": "DF",
-            "altitude": "-6000",
-            "distance": null,
-            "course": null
-          }
-        ],
-        "EGDED": [
-          {
-            "seq": 10,
-            "fix": "PUNOD",
-            "pathTerminator": "IF",
-            "altitude": "-6000",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 20,
-            "fix": "FL976",
-            "pathTerminator": "TF",
-            "altitude": null,
-            "distance": 43.05,
-            "course": 55.36
-          },
-          {
-            "seq": 30,
-            "fix": "EGDED",
-            "pathTerminator": "TF",
-            "altitude": null,
-            "distance": 25.58,
-            "course": 54.09
-          }
-        ],
-        "ENSUG": [
-          {
-            "seq": 10,
-            "fix": "PUNOD",
-            "pathTerminator": "IF",
-            "altitude": "-6000",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 20,
-            "fix": "FL911",
-            "pathTerminator": "TF",
-            "altitude": "+12000",
-            "distance": 18.91,
-            "course": 350.83
-          },
-          {
-            "seq": 30,
-            "fix": "ENSUG",
-            "pathTerminator": "TF",
-            "altitude": null,
-            "distance": 68.93,
-            "course": 345.66
-          }
-        ],
-        "UBROS": [
-          {
-            "seq": 10,
-            "fix": "PUNOD",
-            "pathTerminator": "IF",
-            "altitude": "-6000",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 20,
-            "fix": "FL912",
-            "pathTerminator": "TF",
-            "altitude": "+15000",
-            "distance": 41.59,
-            "course": 21.62
-          },
-          {
-            "seq": 30,
-            "fix": "UBROS",
-            "pathTerminator": "TF",
-            "altitude": null,
-            "distance": 49.79,
-            "course": 21.43
-          }
-        ],
-        "ILVOR": [
-          {
-            "seq": 10,
-            "fix": "PUNOD",
-            "pathTerminator": "IF",
-            "altitude": "-6000",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 20,
-            "fix": "FL911",
-            "pathTerminator": "TF",
-            "altitude": "+12000",
-            "distance": 18.91,
-            "course": 350.83
-          },
-          {
-            "seq": 30,
-            "fix": "ILVOR",
-            "pathTerminator": "TF",
-            "altitude": null,
-            "distance": 49.74,
-            "course": 350.82
-          }
-        ]
-      }
-    },
-    "SID|MIGAK1A|14": {
-      "title": "SID RNAV MIGAK 1A RWY 14",
-      "chartKey": "FL02C",
-      "transitions": {
-        "RWY": [
-          {
-            "seq": 10,
-            "fix": null,
-            "pathTerminator": "CA",
-            "altitude": "+2000",
-            "distance": null,
-            "course": 121.12
-          },
-          {
-            "seq": 20,
-            "fix": "MIGAK",
-            "pathTerminator": "DF",
-            "altitude": "+5700",
-            "distance": null,
-            "course": null
-          }
-        ],
-        "UGREV": [
-          {
-            "seq": 10,
-            "fix": "MIGAK",
-            "pathTerminator": "IF",
-            "altitude": "+5700",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 20,
-            "fix": "UGREV",
-            "pathTerminator": "TF",
-            "altitude": null,
-            "distance": 30.05,
-            "course": 226.96
-          }
-        ],
-        "NESMI": [
-          {
-            "seq": 10,
-            "fix": "MIGAK",
-            "pathTerminator": "IF",
-            "altitude": "+5700",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 20,
-            "fix": "FL913",
-            "pathTerminator": "TF",
-            "altitude": "+9000",
-            "distance": 13.23,
-            "course": 292.17
-          },
-          {
-            "seq": 30,
-            "fix": "FL914",
-            "pathTerminator": "TF",
-            "altitude": null,
-            "distance": 10.83,
-            "course": 292.25
-          },
-          {
-            "seq": 40,
-            "fix": "FL916",
-            "pathTerminator": "TF",
-            "altitude": null,
-            "distance": 49.18,
-            "course": 278.26
-          },
-          {
-            "seq": 50,
-            "fix": "NESMI",
-            "pathTerminator": "TF",
-            "altitude": null,
-            "distance": 41.21,
-            "course": 286.71
-          }
-        ]
-      }
-    },
-    "IAC|VORY|32": {
-      "title": "IAC VOR Y RWY 32",
-      "chartKey": "FL00T",
-      "transitions": {
-        "APCH": [
-          {
-            "seq": 10,
-            "fix": "MATSA",
-            "pathTerminator": "IF",
-            "altitude": "+4000",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 10,
-            "fix": "EPKON",
-            "pathTerminator": "IF",
-            "altitude": "+4000",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 10,
-            "fix": "ANDUT",
-            "pathTerminator": "IF",
-            "altitude": "+4000",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 20,
-            "fix": "ATEVU",
-            "pathTerminator": "CF",
-            "altitude": "+2500",
-            "distance": 6,
-            "course": 301.39
-          },
-          {
-            "seq": 20,
-            "fix": "FL966",
-            "pathTerminator": "AF",
-            "altitude": "+2500",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 20,
-            "fix": "FL967",
-            "pathTerminator": "AF",
-            "altitude": "+2500",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 30,
-            "fix": "ATEVU",
-            "pathTerminator": "CF",
-            "altitude": "+2500",
-            "distance": null,
-            "course": 301.39
-          },
-          {
-            "seq": 30,
-            "fix": "ATEVU",
-            "pathTerminator": "CF",
-            "altitude": "+2500",
-            "distance": null,
-            "course": 301.39
-          }
-        ],
-        "FINAL": [
-          {
-            "seq": 10,
-            "fix": "ATEVU",
-            "pathTerminator": "IF",
-            "altitude": "+2500",
-            "distance": null,
-            "course": null
-          },
-          {
-            "seq": 20,
-            "fix": "DAKRU",
-            "pathTerminator": "CF",
-            "altitude": null,
-            "distance": 5,
-            "course": 301.43
-          },
-          {
-            "seq": 30,
-            "fix": "FL015",
-            "pathTerminator": "CF",
-            "altitude": "+810",
-            "distance": 2.6,
-            "course": 301.45
-          },
-          {
-            "seq": 40,
-            "fix": "FL002",
-            "pathTerminator": "CF",
-            "altitude": null,
-            "distance": 2.34,
-            "course": 301.46
-          }
-        ],
-        "MA": [
-          {
-            "seq": 10,
-            "fix": "SUDBA",
-            "pathTerminator": "CF",
-            "altitude": "+6000",
-            "distance": 28.43,
-            "course": 301.39
-          },
-          {
-            "seq": 20,
-            "fix": "SUDBA",
-            "pathTerminator": "HM",
-            "altitude": "+6000",
-            "distance": null,
-            "course": 121.37
           }
         ]
       }

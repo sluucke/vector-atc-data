@@ -1,6 +1,6 @@
 {
   "icao": "SBGO",
-  "syncedAt": "2026-11-12",
+  "syncedAt": "2026-12-03",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBGO",
   "charts": [
     {
@@ -80,8 +80,8 @@
       "type": "REA",
       "name": "XN-Anápolis",
       "code": "SBXN",
-      "amdt": "2611A0",
-      "date": "2026-10-29",
+      "amdt": "2612A0",
+      "date": "2026-11-26",
       "file": "/charts/SBGO/rea-xn-xn-anapolis.pdf"
     },
     {
@@ -152,8 +152,8 @@
       "type": "VAC",
       "name": "RWY 14/32",
       "code": "",
-      "amdt": "2405A1",
-      "date": "2024-05-16",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBGO/vac-rwy-14-32-rwy-14-32.pdf"
     }
   ]

@@ -13,9 +13,9 @@
     "magneticVariationSource": "Carta DECEA — VAR 21°W"
   },
   "airac": {
-    "cycle": "2603A1",
-    "effective": "2026-03-19",
-    "checkedAt": "2026-09-10",
+    "cycle": "2611A1",
+    "effective": "2026-10-29",
+    "checkedAt": "2026-12-03",
     "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBSG"
   },
   "frequencies": {

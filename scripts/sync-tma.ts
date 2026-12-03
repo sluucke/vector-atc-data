@@ -15,7 +15,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { download, fetchAisweb, fetchText, slug, tag } from "./lib/aisweb";
+import { TMA_CHART_TYPES, download, fetchAisweb, fetchText, slug, tag } from "./lib/aisweb";
 import type { Chart, ChartCatalog } from "../src/types";
 
 const VISUAL_INDEX = "https://aisweb.decea.mil.br/?i=cartas&p=visuais";
@@ -88,7 +88,8 @@ async function reaSheets(): Promise<Sheet[]> {
         name: name.replace(/^CCV\s+REA\s+/i, ""),
         amdt: row.match(/data-search="(\d{4}A\d)"/)?.[1] ?? "",
         date: last ? `${last[1]}-${last[2]}-${last[3]}` : "",
-        href,
+        // The page links its PDFs with a path relative to the site.
+        href: new URL(href, VISUAL_INDEX).href,
       },
     ];
   });
@@ -130,4 +131,24 @@ for (const sheet of sheets) {
     fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + "\n");
   }
   console.log(`  ${sheet.type.padEnd(7)} ${sheet.tma} ${sheet.name} (${sheet.amdt}) → ${TMA_AIRPORTS[sheet.tma].join(", ")}`);
+}
+
+// A sheet DECEA renamed or withdrew (REA "WH" became "WH1") would otherwise
+// stay in the catalog, pointing at a PDF that no longer exists.
+const published = new Map<string, Set<string>>();
+for (const sheet of sheets) {
+  for (const icao of TMA_AIRPORTS[sheet.tma]) {
+    published.set(icao, (published.get(icao) ?? new Set()).add(sheet.key));
+  }
+}
+for (const [icao, keys] of published) {
+  const catalogPath = path.join("content", icao, "charts.json");
+  if (!fs.existsSync(catalogPath)) continue;
+  const catalog = JSON.parse(fs.readFileSync(catalogPath, "utf-8")) as ChartCatalog;
+  const kept = catalog.charts.filter((c) => !TMA_CHART_TYPES.has(c.type) || keys.has(c.key));
+  const dropped = catalog.charts.length - kept.length;
+  if (dropped === 0) continue;
+  catalog.charts = kept;
+  fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + "\n");
+  console.log(`  ${icao}: ${dropped} carta(s) de TMA retirada(s) do catálogo`);
 }

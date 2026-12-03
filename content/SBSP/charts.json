@@ -1,6 +1,6 @@
 {
   "icao": "SBSP",
-  "syncedAt": "2026-11-12",
+  "syncedAt": "2026-12-03",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBSP",
   "charts": [
     {
@@ -17,8 +17,8 @@
       "type": "ARC",
       "name": "ARC SÃO PAULO",
       "code": "SBXP",
-      "amdt": "2611A1",
-      "date": "2026-10-29",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBSP/arc-sbxp-arc-sao-paulo.pdf"
     },
     {
@@ -71,8 +71,8 @@
       "type": "IAC",
       "name": "RNP S RWY 35R",
       "code": "SP02D",
-      "amdt": "2608A1",
-      "date": "2026-08-06",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBSP/iac-sp02d-rnp-s-rwy-35r.pdf"
     },
     {
@@ -123,11 +123,11 @@
     {
       "key": "SP00U",
       "type": "IAC",
-      "name": "VOR Y RWY 35L/35R",
+      "name": "VOR RWY 35L/35R",
       "code": "SP00U",
-      "amdt": "2608A1",
-      "date": "2026-08-06",
-      "file": "/charts/SBSP/iac-sp00u-vor-y-rwy-35l-35r.pdf"
+      "amdt": "2612A1",
+      "date": "2026-11-26",
+      "file": "/charts/SBSP/iac-sp00u-vor-rwy-35l-35r.pdf"
     },
     {
       "key": "SP00O",
@@ -148,22 +148,13 @@
       "file": "/charts/SBSP/pdc-sbsp-pdc-sbsp-pdc.pdf"
     },
     {
-      "key": "rea-xp1",
+      "key": "rea-xp",
       "type": "REA",
-      "name": "XP1-SÃO PAULO",
+      "name": "XP-SÃO PAULO",
       "code": "SBXP",
-      "amdt": "2603A1",
-      "date": "2026-03-19",
-      "file": "/charts/SBSP/rea-xp1-xp1-sao-paulo.pdf"
-    },
-    {
-      "key": "rea-xp2",
-      "type": "REA",
-      "name": "XP2-SÃO PAULO",
-      "code": "SBXP",
-      "amdt": "2603A1",
-      "date": "2026-03-19",
-      "file": "/charts/SBSP/rea-xp2-xp2-sao-paulo.pdf"
+      "amdt": "2612A1",
+      "date": "2026-11-26",
+      "file": "/charts/SBSP/rea-xp-xp-sao-paulo.pdf"
     },
     {
       "key": "omni-rwy-17l-17r-35l-35r",
@@ -206,8 +197,8 @@
       "type": "SID",
       "name": "RNAV UBRAM 1A RWY 17R/17L",
       "code": "SP02A",
-      "amdt": "2610A1",
-      "date": "2026-10-01",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBSP/sid-sp02a-rnav-ubram-1a-rwy-17r-17l.pdf"
     },
     {
@@ -215,8 +206,8 @@
       "type": "SID",
       "name": "RNAV UBRAM 1B RWY 35R/35L",
       "code": "SP02B",
-      "amdt": "2610A1",
-      "date": "2026-10-01",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBSP/sid-sp02b-rnav-ubram-1b-rwy-35r-35l.pdf"
     },
     {

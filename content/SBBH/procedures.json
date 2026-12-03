@@ -1,600 +1,542 @@
 [
   {
-    "id": "sid-gedar2a",
+    "id": "sid-armom1a",
     "type": "SID",
     "runway": "13",
-    "name": "GEDAR 2A",
+    "name": "ARMOM 1A",
     "category": "RNAV",
     "chartKey": "BH01P",
-    "geometryKey": "SID|GEDAR2A|13",
+    "geometryKey": "SID|ARMOM1A|13",
     "notes": "",
     "fixes": [
-      "KUBEX",
-      "KIMUS",
-      "UTLIK",
-      "BH009",
-      "BH011",
-      "GEDAR",
-      "BH016",
+      "BH088",
+      "NEBUS",
+      "BH089",
+      "LITUK",
+      "ASBEG",
+      "BH097",
+      "BH108",
+      "BH099",
+      "BH101",
+      "ARMOM",
+      "BH103",
+      "RORIP",
+      "UBNAK",
       "PABES",
       "GIMPO"
     ],
-    "commonRoute": "KUBEX → KIMUS → UTLIK → BH009 → BH011 → GEDAR",
+    "commonRoute": "BH088 → NEBUS → BH089 → LITUK → ASBEG → BH097 → BH108 → BH099 → BH101 → ARMOM",
     "transitions": [
       {
+        "fix": "RORIP",
+        "desc": "51.95 NM · via BH103"
+      },
+      {
         "fix": "PABES",
-        "desc": "52.52 NM · via BH016"
+        "desc": "49.12 NM · via UBNAK"
       },
       {
         "fix": "GIMPO",
-        "desc": "26.6 NM"
+        "desc": "26.46 NM"
       }
     ]
   },
   {
-    "id": "sid-gepna3a",
+    "id": "sid-asbeg1a",
     "type": "SID",
     "runway": "13",
-    "name": "GEPNA 3A",
+    "name": "ASBEG 1A",
     "category": "RNAV",
-    "chartKey": "BH01J",
-    "geometryKey": "SID|GEPNA3A|13",
+    "chartKey": "BH02C",
+    "geometryKey": "SID|ASBEG1A|13",
     "notes": "",
     "fixes": [
-      "IRAXO",
-      "GEPNA",
-      "BH003",
-      "BH051",
-      "BH006",
-      "MOTMA",
-      "ANDEM",
-      "BH021",
+      "BH088",
+      "NEBUS",
+      "BH089",
+      "LITUK",
+      "ASBEG",
+      "BH093",
+      "BH098",
+      "BH096",
+      "BUTAM",
+      "ANSEM",
+      "EGBIG",
+      "KADOR"
+    ],
+    "commonRoute": "BH088 → NEBUS → BH089 → LITUK → ASBEG → BH093 → BH098 → BH096 → BUTAM",
+    "transitions": [
+      {
+        "fix": "ANSEM",
+        "desc": "31.35 NM"
+      },
+      {
+        "fix": "EGBIG",
+        "desc": "29.56 NM"
+      },
+      {
+        "fix": "KADOR",
+        "desc": "34.74 NM"
+      }
+    ]
+  },
+  {
+    "id": "sid-nicar1a",
+    "type": "SID",
+    "runway": "13",
+    "name": "NICAR 1A",
+    "category": "RNAV",
+    "chartKey": "BH01N",
+    "geometryKey": "SID|NICAR1A|13",
+    "notes": "",
+    "fixes": [
+      "BH088",
+      "NEBUS",
+      "BH089",
+      "LITUK",
+      "BH091",
+      "NICAR",
+      "MEXUS",
+      "PANAS",
+      "UGULO"
+    ],
+    "commonRoute": "BH088 → NEBUS → BH089 → LITUK → BH091 → NICAR",
+    "transitions": [
+      {
+        "fix": "MEXUS",
+        "desc": "39.38 NM"
+      },
+      {
+        "fix": "PANAS",
+        "desc": "70.2 NM"
+      },
+      {
+        "fix": "UGULO",
+        "desc": "34.42 NM"
+      }
+    ]
+  },
+  {
+    "id": "sid-optuk1a",
+    "type": "SID",
+    "runway": "13",
+    "name": "OPTUK 1A",
+    "category": "RNAV",
+    "chartKey": "BH01J",
+    "geometryKey": "SID|OPTUK1A|13",
+    "notes": "",
+    "fixes": [
+      "BH088",
+      "OPTUK",
+      "BH106",
+      "UGVUS",
       "GAZAR",
       "ESLUM",
       "MAVGU",
-      "KOVED",
+      "BH107",
+      "BH092",
+      "BH169",
+      "BH172",
+      "MIMIP",
+      "BH168",
+      "LOGUP",
       "DEUCA",
-      "MIMIP"
+      "BH171",
+      "KOXIR",
+      "OLEAR"
     ],
-    "commonRoute": "IRAXO → GEPNA",
+    "commonRoute": "BH088 → OPTUK",
     "transitions": [
       {
-        "fix": "ANDEM",
-        "desc": "42.98 NM · via BH003 → BH051 → BH006 → MOTMA"
-      },
-      {
         "fix": "MAVGU",
-        "desc": "32.77 NM · via BH021 → GAZAR → ESLUM"
-      },
-      {
-        "fix": "GAZAR",
-        "desc": "15.68 NM · via BH021"
-      },
-      {
-        "fix": "DEUCA",
-        "desc": "25.21 NM · via BH003 → BH051 → BH006 → KOVED"
+        "desc": "32.77 NM · via BH106 → UGVUS → GAZAR → ESLUM"
       },
       {
         "fix": "MIMIP",
-        "desc": "22.75 NM · via BH003 → BH051 → BH006 → MOTMA"
+        "desc": "22.12 NM · via BH107 → BH092 → BH169 → BH172"
+      },
+      {
+        "fix": "DEUCA",
+        "desc": "21.55 NM · via BH107 → BH092 → BH168 → LOGUP"
+      },
+      {
+        "fix": "GAZAR",
+        "desc": "11.55 NM · ≥15000 ft · via BH106 → UGVUS"
+      },
+      {
+        "fix": "OLEAR",
+        "desc": "45.19 NM · via BH107 → BH092 → BH169 → BH171 → KOXIR"
       }
     ]
   },
   {
-    "id": "sid-ilrot3a",
+    "id": "sid-utmeb1c",
     "type": "SID",
     "runway": "13",
-    "name": "ILROT 3A",
+    "name": "UTMEB 1C",
     "category": "RNAV",
     "chartKey": "BH01L",
-    "geometryKey": "SID|ILROT3A|13",
+    "geometryKey": "SID|UTMEB1C|13",
     "notes": "",
     "fixes": [
-      "IRAXO",
-      "KUBEX",
-      "ILROT",
-      "BH002",
-      "ISNOG",
-      "EVSEL",
-      "KOVED",
+      "BH088",
+      "NEBUS",
+      "BH149",
+      "UTMEB",
+      "BH151",
+      "BH167",
+      "KONPO",
       "DEUCA",
-      "MOTMA",
-      "ANDEM",
-      "MIMIP",
-      "BH008",
+      "GAZAR"
+    ],
+    "commonRoute": "BH088 → NEBUS → BH149 → UTMEB",
+    "transitions": [
+      {
+        "fix": "KONPO",
+        "desc": "12.96 NM · via BH151 → BH167"
+      },
+      {
+        "fix": "DEUCA",
+        "desc": "24.44 NM · via BH151 → BH167"
+      },
+      {
+        "fix": "GAZAR",
+        "desc": "17.48 NM"
+      }
+    ]
+  },
+  {
+    "id": "sid-eroga1b",
+    "type": "SID",
+    "runway": "31",
+    "name": "EROGA 1B",
+    "category": "RNAV",
+    "chartKey": "BH01S",
+    "geometryKey": "SID|EROGA1B|31",
+    "notes": "",
+    "fixes": [
+      "BH109",
+      "BH111",
+      "BH121",
+      "BH159",
+      "IVROD",
+      "GELOR",
+      "BH126",
+      "BH127",
+      "EROGA",
+      "BH128",
+      "BH129",
+      "ANSEM",
+      "EGBIG",
+      "KADOR",
+      "MEXUS",
+      "PANAS",
+      "UGULO"
+    ],
+    "commonRoute": "BH109 → BH111 → BH121 → BH159 → IVROD → GELOR → BH126 → BH127 → EROGA",
+    "transitions": [
+      {
+        "fix": "ANSEM",
+        "desc": "53.54 NM · via BH128 → BH129"
+      },
+      {
+        "fix": "EGBIG",
+        "desc": "49.41 NM · via BH128 → BH129"
+      },
+      {
+        "fix": "KADOR",
+        "desc": "48.53 NM · via BH128 → BH129"
+      },
+      {
+        "fix": "MEXUS",
+        "desc": "54.06 NM"
+      },
+      {
+        "fix": "PANAS",
+        "desc": "83.88 NM"
+      },
+      {
+        "fix": "UGULO",
+        "desc": "42.89 NM"
+      }
+    ]
+  },
+  {
+    "id": "sid-ivrod1b",
+    "type": "SID",
+    "runway": "31",
+    "name": "IVROD 1B",
+    "category": "RNAV",
+    "chartKey": "BH01R",
+    "geometryKey": "SID|IVROD1B|31",
+    "notes": "",
+    "fixes": [
+      "BH109",
+      "BH111",
+      "BH121",
+      "BH159",
+      "IVROD",
+      "BH124",
+      "OGMOM",
       "GAZAR",
       "ESLUM",
       "MAVGU"
     ],
-    "commonRoute": "IRAXO → KUBEX → ILROT",
+    "commonRoute": "BH109 → BH111 → BH121 → BH159 → IVROD",
     "transitions": [
       {
-        "fix": "ISNOG",
-        "desc": "24.51 NM · ≤12000 ft · via BH002"
-      },
-      {
-        "fix": "DEUCA",
-        "desc": "25.21 NM · via BH002 → EVSEL → KOVED"
-      },
-      {
-        "fix": "ANDEM",
-        "desc": "42.98 NM · via BH002 → EVSEL → MOTMA"
-      },
-      {
-        "fix": "MIMIP",
-        "desc": "22.75 NM · via BH002 → EVSEL → MOTMA"
-      },
-      {
         "fix": "MAVGU",
-        "desc": "32.77 NM · via BH008 → GAZAR → ESLUM"
+        "desc": "32.77 NM · via BH124 → OGMOM → GAZAR → ESLUM"
       },
       {
         "fix": "GAZAR",
-        "desc": "15.91 NM · via BH008"
+        "desc": "9.63 NM · ≥15000 ft · via BH124 → OGMOM"
       }
     ]
   },
   {
-    "id": "sid-kimus1a",
-    "type": "SID",
-    "runway": "13",
-    "name": "KIMUS 1A",
-    "category": "RNAV",
-    "chartKey": "BH02C",
-    "geometryKey": "SID|KIMUS1A|13",
-    "notes": "",
-    "fixes": [
-      "KUBEX",
-      "KIMUS",
-      "UTLIK",
-      "ILPIR",
-      "BH079",
-      "BH009",
-      "BH011",
-      "GEDAR",
-      "GIMPO",
-      "BH017",
-      "KADOR",
-      "BH016",
-      "PABES"
-    ],
-    "commonRoute": "KUBEX → KIMUS",
-    "transitions": [
-      {
-        "fix": "ILPIR",
-        "desc": "22.3 NM · via UTLIK"
-      },
-      {
-        "fix": "GIMPO",
-        "desc": "26.6 NM · via UTLIK → BH079 → BH009 → BH011 → GEDAR"
-      },
-      {
-        "fix": "KADOR",
-        "desc": "40.75 NM · via UTLIK → BH017"
-      },
-      {
-        "fix": "PABES",
-        "desc": "52.52 NM · via UTLIK → BH079 → BH009 → BH011 → GEDAR → BH016"
-      }
-    ]
-  },
-  {
-    "id": "sid-popni1a",
-    "type": "SID",
-    "runway": "13",
-    "name": "POPNI 1A",
-    "category": "RNAV",
-    "chartKey": "BH01N",
-    "geometryKey": "SID|POPNI1A|13",
-    "notes": "",
-    "fixes": [
-      "KUBEX",
-      "OPSAB",
-      "VUKPU",
-      "POPNI",
-      "IVPEL",
-      "DOMRO",
-      "PANAS",
-      "GAVAB",
-      "EVPAD"
-    ],
-    "commonRoute": "KUBEX → OPSAB → VUKPU → POPNI",
-    "transitions": [
-      {
-        "fix": "PANAS",
-        "desc": "30 NM · via IVPEL → DOMRO"
-      },
-      {
-        "fix": "EVPAD",
-        "desc": "8.85 NM · via GAVAB"
-      }
-    ]
-  },
-  {
-    "id": "sid-utlik1a",
-    "type": "SID",
-    "runway": "13",
-    "name": "UTLIK 1A",
-    "category": "RNAV",
-    "chartKey": "BH01O",
-    "geometryKey": "SID|UTLIK1A|13",
-    "notes": "",
-    "fixes": [
-      "KUBEX",
-      "KIMUS",
-      "UTLIK",
-      "BH017",
-      "KADOR",
-      "ILPIR"
-    ],
-    "commonRoute": "KUBEX → KIMUS → UTLIK",
-    "transitions": [
-      {
-        "fix": "KADOR",
-        "desc": "40.75 NM · via BH017"
-      },
-      {
-        "fix": "ILPIR",
-        "desc": "22.3 NM"
-      }
-    ]
-  },
-  {
-    "id": "sid-eguso2a",
+    "id": "sid-sibon1b",
     "type": "SID",
     "runway": "31",
-    "name": "EGUSO 2A",
-    "category": "RNAV",
-    "chartKey": "BH01S",
-    "geometryKey": "SID|EGUSO2A|31",
-    "notes": "",
-    "fixes": [
-      "IVSAM",
-      "BH019",
-      "BH023",
-      "EGUSO",
-      "VUKPU",
-      "PANIK",
-      "ILPIR",
-      "BH026",
-      "IVPEL",
-      "DOMRO",
-      "PANAS",
-      "BH027",
-      "EVPAD",
-      "ANPEK",
-      "KADOR"
-    ],
-    "commonRoute": "IVSAM → BH019 → BH023 → EGUSO",
-    "transitions": [
-      {
-        "fix": "ILPIR",
-        "desc": "20 NM · via VUKPU → PANIK"
-      },
-      {
-        "fix": "PANAS",
-        "desc": "30 NM · via BH026 → IVPEL → DOMRO"
-      },
-      {
-        "fix": "EVPAD",
-        "desc": "9.49 NM · via BH026 → BH027"
-      },
-      {
-        "fix": "KADOR",
-        "desc": "41.88 NM · via VUKPU → PANIK → ANPEK"
-      }
-    ]
-  },
-  {
-    "id": "sid-ivsam3a",
-    "type": "SID",
-    "runway": "31",
-    "name": "IVSAM 3A",
+    "name": "SIBON 1B",
     "category": "RNAV",
     "chartKey": "BH01R",
-    "geometryKey": "SID|IVSAM3A|31",
+    "geometryKey": "SID|SIBON1B|31",
     "notes": "",
     "fixes": [
-      "IVSAM",
-      "BH019",
-      "BH024",
-      "GAZAR",
-      "ESLUM",
-      "MAVGU",
-      "BH086",
-      "BH087",
-      "MOTMA",
-      "ANDEM",
-      "KOVED",
+      "BH109",
+      "BH111",
+      "BH112",
+      "SIBON",
+      "BH118",
+      "ILTUP",
+      "OLEAR",
+      "LOGUP",
       "DEUCA",
-      "NEKEG",
+      "BH119",
+      "EVROP",
       "MIMIP"
     ],
-    "commonRoute": "IVSAM",
+    "commonRoute": "BH109 → BH111 → BH112 → SIBON",
     "transitions": [
       {
-        "fix": "MAVGU",
-        "desc": "32.77 NM · via BH019 → BH024 → GAZAR → ESLUM"
-      },
-      {
-        "fix": "GAZAR",
-        "desc": "25.39 NM · via BH019 → BH024"
-      },
-      {
-        "fix": "ANDEM",
-        "desc": "42.98 NM · via BH086 → BH087 → MOTMA"
+        "fix": "OLEAR",
+        "desc": "56.15 NM · via BH118 → ILTUP"
       },
       {
         "fix": "DEUCA",
-        "desc": "25.21 NM · via BH086 → BH087 → KOVED"
+        "desc": "21.55 NM · via BH118 → LOGUP"
       },
       {
         "fix": "MIMIP",
-        "desc": "7.3 NM · via BH086 → BH087 → NEKEG"
+        "desc": "12.35 NM · via BH118 → BH119 → EVROP"
       }
     ]
   },
   {
-    "id": "sid-tipli2a",
+    "id": "sid-trivi1b",
     "type": "SID",
     "runway": "31",
-    "name": "TIPLI 2A",
+    "name": "TRIVI 1B",
     "category": "RNAV",
     "chartKey": "BH01Q",
-    "geometryKey": "SID|TIPLI2A|31",
+    "geometryKey": "SID|TRIVI1B|31",
     "notes": "",
     "fixes": [
-      "IVSAM",
-      "PUMAT",
-      "BH013",
-      "BH049",
-      "TIPLI",
-      "EDSUX",
-      "PABES",
-      "GIMPO"
+      "BH109",
+      "BH111",
+      "BH112",
+      "EGLEP",
+      "TRIVI",
+      "BH113",
+      "BH114",
+      "BH116",
+      "GIMPO",
+      "RORIP",
+      "BH103",
+      "PABES"
     ],
-    "commonRoute": "IVSAM → PUMAT → BH013 → BH049 → TIPLI",
+    "commonRoute": "BH109 → BH111 → BH112 → EGLEP → TRIVI → BH113 → BH114 → BH116",
     "transitions": [
       {
-        "fix": "PABES",
-        "desc": "60.27 NM · via EDSUX"
+        "fix": "GIMPO",
+        "desc": "9.64 NM"
       },
       {
-        "fix": "GIMPO",
-        "desc": "14.73 NM"
+        "fix": "RORIP",
+        "desc": "56.4 NM · via GIMPO"
+      },
+      {
+        "fix": "PABES",
+        "desc": "52.5 NM · via BH103"
       }
     ]
   },
   {
-    "id": "star-equiv1a",
+    "id": "star-ilmep1a",
     "type": "STAR",
     "runway": "13",
-    "name": "EQUIV 1A",
-    "category": "RNAV",
-    "chartKey": "BH01K",
-    "geometryKey": "STAR|EQUIV1A|13",
-    "notes": "",
-    "fixes": [
-      "OPTEB",
-      "EQUIV",
-      "ISNEM",
-      "USVOL",
-      "BH064",
-      "BH063",
-      "BH062",
-      "BH061",
-      "VASIX",
-      "BH057",
-      "BH056",
-      "PUMAT"
-    ],
-    "entryFixes": [
-      "OPTEB",
-      "ISNEM",
-      "USVOL"
-    ],
-    "route": null,
-    "iaf": "PUMAT"
-  },
-  {
-    "id": "star-obleb2a",
-    "type": "STAR",
-    "runway": "13",
-    "name": "OBLEB 2A",
-    "category": "RNAV",
-    "chartKey": "BH01A",
-    "geometryKey": "STAR|OBLEB2A|13",
-    "notes": "",
-    "fixes": [
-      "NIPDA",
-      "BH073",
-      "BH072",
-      "OBLEB",
-      "PULKU",
-      "DAKDA",
-      "BH077",
-      "BH076",
-      "BH074",
-      "BH071",
-      "ERVIM"
-    ],
-    "entryFixes": [
-      "NIPDA",
-      "PULKU",
-      "DAKDA"
-    ],
-    "route": null,
-    "iaf": "OBLEB"
-  },
-  {
-    "id": "star-utbid1a",
-    "type": "STAR",
-    "runway": "13",
-    "name": "UTBID 1A",
-    "category": "RNAV",
-    "chartKey": "BH01E",
-    "geometryKey": "STAR|UTBID1A|13",
-    "notes": "",
-    "fixes": [
-      "VULAD",
-      "UTBID",
-      "REINA",
-      "GEVMI",
-      "EKINU",
-      "BH058",
-      "VASIX",
-      "BH057",
-      "BH056",
-      "PUMAT"
-    ],
-    "entryFixes": [
-      "VULAD",
-      "REINA",
-      "GEVMI"
-    ],
-    "route": null,
-    "iaf": "PUMAT"
-  },
-  {
-    "id": "star-utnul1a",
-    "type": "STAR",
-    "runway": "13",
-    "name": "UTNUL 1A",
+    "name": "ILMEP 1A",
     "category": "RNAV",
     "chartKey": "BH00Z",
-    "geometryKey": "STAR|UTNUL1A|13",
+    "geometryKey": "STAR|ILMEP1A|13",
     "notes": "",
     "fixes": [
       "AROVA",
       "KIBAP",
-      "UTNUL",
-      "BH053",
-      "BH052",
-      "BH051",
-      "ERVIM"
+      "ILMEP",
+      "BH137",
+      "BH136",
+      "TEDIP"
     ],
     "entryFixes": [
       "AROVA",
       "KIBAP"
     ],
     "route": null,
-    "iaf": "ERVIM"
+    "iaf": "TEDIP"
   },
   {
-    "id": "star-equiv1b",
+    "id": "star-nelod1a",
     "type": "STAR",
-    "runway": "31",
-    "name": "EQUIV 1B",
+    "runway": "13",
+    "name": "NELOD 1A",
     "category": "RNAV",
-    "chartKey": "BH01G",
-    "geometryKey": "STAR|EQUIV1B|31",
+    "chartKey": "BH01A",
+    "geometryKey": "STAR|NELOD1A|13",
     "notes": "",
     "fixes": [
-      "ISNEM",
-      "EQUIV",
-      "OPTEB",
-      "USVOL",
-      "BH064",
-      "BH063",
-      "BH062",
-      "BH061",
-      "BH049",
-      "VASIX",
-      "BH048",
-      "BH044",
-      "BH052",
-      "BH041",
-      "OGRET"
-    ],
-    "entryFixes": [
-      "ISNEM",
-      "OPTEB",
-      "USVOL"
-    ],
-    "route": null,
-    "iaf": "OGRET"
-  },
-  {
-    "id": "star-obleb1b",
-    "type": "STAR",
-    "runway": "31",
-    "name": "OBLEB 1B",
-    "category": "RNAV",
-    "chartKey": "BH01C",
-    "geometryKey": "STAR|OBLEB1B|31",
-    "notes": "",
-    "fixes": [
+      "NIPDA",
+      "BH161",
+      "BH142",
+      "NELOD",
+      "BH138",
+      "MUGIV",
+      "TEDIP",
       "DAKDA",
       "BH077",
       "BH076",
-      "BH074",
-      "OBLEB",
-      "NIPDA",
-      "BH073",
-      "BH072",
-      "PULKU",
-      "OGRET"
+      "BH163",
+      "PULKU"
     ],
     "entryFixes": [
-      "DAKDA",
       "NIPDA",
+      "DAKDA",
       "PULKU"
     ],
     "route": null,
-    "iaf": "OBLEB"
+    "iaf": "TEDIP"
   },
   {
-    "id": "star-umdir1b",
+    "id": "star-umgiv1a",
+    "type": "STAR",
+    "runway": "13",
+    "name": "UMGIV 1A",
+    "category": "RNAV",
+    "chartKey": "BH01E",
+    "geometryKey": "STAR|UMGIV1A|13",
+    "notes": "",
+    "fixes": [
+      "VULAD",
+      "UMGIV",
+      "REINA",
+      "LUVSU",
+      "BH156",
+      "BH154",
+      "BH153",
+      "EGUXA"
+    ],
+    "entryFixes": [
+      "VULAD",
+      "REINA",
+      "LUVSU"
+    ],
+    "route": null,
+    "iaf": "EGUXA"
+  },
+  {
+    "id": "star-ilmep1b",
     "type": "STAR",
     "runway": "31",
-    "name": "UMDIR 1B",
+    "name": "ILMEP 1B",
     "category": "RNAV",
     "chartKey": "BH01B",
-    "geometryKey": "STAR|UMDIR1B|31",
+    "geometryKey": "STAR|ILMEP1B|31",
     "notes": "",
     "fixes": [
       "AROVA",
       "KIBAP",
-      "UMDIR",
-      "BH041",
-      "OGRET"
+      "ILMEP",
+      "BH152",
+      "BH144",
+      "GERBO"
     ],
     "entryFixes": [
       "AROVA",
       "KIBAP"
     ],
     "route": null,
-    "iaf": "UMDIR"
+    "iaf": "GERBO"
   },
   {
-    "id": "star-utbid1b",
+    "id": "star-nelod1b",
     "type": "STAR",
     "runway": "31",
-    "name": "UTBID 1B",
+    "name": "NELOD 1B",
     "category": "RNAV",
-    "chartKey": "BH01F",
-    "geometryKey": "STAR|UTBID1B|31",
+    "chartKey": "BH01C",
+    "geometryKey": "STAR|NELOD1B|31",
     "notes": "",
     "fixes": [
-      "GEVMI",
-      "EKINU",
-      "UTBID",
-      "VULAD",
-      "REINA",
-      "BH058",
-      "VASIX",
-      "BH048",
-      "BH044",
-      "BH052",
-      "BH041",
-      "OGRET"
+      "NIPDA",
+      "BH128",
+      "BH166",
+      "BH164",
+      "NEBUD",
+      "NELOD",
+      "TIDPA",
+      "DAKDA",
+      "BH077",
+      "BH076",
+      "BH163",
+      "PULKU"
     ],
     "entryFixes": [
-      "GEVMI",
+      "NIPDA",
+      "DAKDA",
+      "PULKU"
+    ],
+    "route": null,
+    "iaf": "TIDPA"
+  },
+  {
+    "id": "star-umgiv1b",
+    "type": "STAR",
+    "runway": "31",
+    "name": "UMGIV 1B",
+    "category": "RNAV",
+    "chartKey": "BH01F",
+    "geometryKey": "STAR|UMGIV1B|31",
+    "notes": "",
+    "fixes": [
+      "LUVSU",
+      "UMGIV",
+      "VULAD",
+      "REINA",
+      "BH156",
+      "BH141",
+      "BH147",
+      "BH118",
+      "BH139",
+      "BH144",
+      "GERBO"
+    ],
+    "entryFixes": [
+      "LUVSU",
       "VULAD",
       "REINA"
     ],
     "route": null,
-    "iaf": "OGRET"
+    "iaf": "GERBO"
   }
 ]

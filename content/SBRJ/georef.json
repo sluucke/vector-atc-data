@@ -146,29 +146,5 @@
         "rmsMeters": 315
       }
     }
-  },
-  "RJ00Q": {
-    "file": "/charts/SBRJ/sid-rj00q-pumso-4b-rwy-02r.pdf",
-    "pages": {
-      "1": {
-        "width": 413.86,
-        "height": 623.62,
-        "affine": [
-          273.9788676,
-          0,
-          -4826519.637,
-          0,
-          -273.9788676,
-          -2484026.166
-        ],
-        "fixes": [
-          "ISRIN",
-          "MALDU",
-          "PUMSO",
-          "UBMIG"
-        ],
-        "rmsMeters": 340
-      }
-    }
   }
 }

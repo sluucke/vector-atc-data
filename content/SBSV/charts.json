@@ -1,6 +1,6 @@
 {
   "icao": "SBSV",
-  "syncedAt": "2026-11-12",
+  "syncedAt": "2026-12-03",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBSV",
   "charts": [
     {
@@ -17,8 +17,8 @@
       "type": "ARC",
       "name": "ARC SALVADOR",
       "code": "SBXS",
-      "amdt": "2611A1",
-      "date": "2026-10-29",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBSV/arc-sbxs-arc-salvador.pdf"
     },
     {
@@ -161,8 +161,8 @@
       "type": "SID",
       "name": "OMNI RWY 10/28",
       "code": "",
-      "amdt": "2608A1",
-      "date": "2026-08-06",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBSV/sid-omni-rwy-10-28-omni-rwy-10-28.pdf"
     },
     {
@@ -206,8 +206,8 @@
       "type": "SID",
       "name": "RNAV UTLED 1B RWY 28",
       "code": "SV02L",
-      "amdt": "2608A1",
-      "date": "2026-08-06",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBSV/sid-sv02l-rnav-utled-1b-rwy-28.pdf"
     },
     {
@@ -215,8 +215,8 @@
       "type": "STAR",
       "name": "RNAV AKPAS 1A RWY 10",
       "code": "SV02D",
-      "amdt": "2608A1",
-      "date": "2026-08-06",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBSV/star-sv02d-rnav-akpas-1a-rwy-10.pdf"
     },
     {
@@ -224,8 +224,8 @@
       "type": "STAR",
       "name": "RNAV AKPAS 1B RWY 28",
       "code": "SV02H",
-      "amdt": "2608A1",
-      "date": "2026-08-06",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBSV/star-sv02h-rnav-akpas-1b-rwy-28.pdf"
     },
     {
@@ -251,8 +251,8 @@
       "type": "STAR",
       "name": "RNAV RELOP 1A - UDESI 2A RWY 10",
       "code": "SV02B",
-      "amdt": "2608A1",
-      "date": "2026-08-06",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBSV/star-sv02b-rnav-relop-1a-udesi-2a-rwy-10.pdf"
     },
     {
@@ -260,8 +260,8 @@
       "type": "STAR",
       "name": "RNAV UDESI 2B RWY 28",
       "code": "SV02K",
-      "amdt": "2608A1",
-      "date": "2026-08-06",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBSV/star-sv02k-rnav-udesi-2b-rwy-28.pdf"
     },
     {

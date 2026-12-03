@@ -1,0 +1,19 @@
+name: Redeploy Vector ATC
+
+# For a release published by hand (the scheduled Sync could not reach AISWEB,
+# say): rebuilds the site so it picks up the latest data release.
+on:
+  workflow_dispatch:
+
+jobs:
+  redeploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call the Vercel deploy hook
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "VERCEL_DEPLOY_HOOK não configurado." && exit 1
+          fi
+          curl -fsS -X POST "$HOOK" > /dev/null && echo "Deploy do Vector ATC disparado."

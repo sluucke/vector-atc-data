@@ -443,7 +443,7 @@
     "geometryKey": "STAR|SINAG1A|02L/02R",
     "notes": "",
     "fixes": [
-      "MCA",
+      "ILPED",
       "SINAG",
       "UMDED",
       "TOLOM",
@@ -644,7 +644,7 @@
     "geometryKey": "STAR|SINAG1B|20L/20R",
     "notes": "",
     "fixes": [
-      "MCA",
+      "ILPED",
       "SINAG",
       "UMDED",
       "EVRIR"

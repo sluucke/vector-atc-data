@@ -1,6 +1,6 @@
 {
   "icao": "SBBR",
-  "syncedAt": "2026-11-12",
+  "syncedAt": "2026-12-03",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBBR",
   "charts": [
     {
@@ -89,8 +89,8 @@
       "type": "ARC",
       "name": "ARC BRASÍLIA",
       "code": "SBWR",
-      "amdt": "2611A1",
-      "date": "2026-10-29",
+      "amdt": "2612A2",
+      "date": "2026-11-26",
       "file": "/charts/SBBR/arc-sbwr-arc-brasilia.pdf"
     },
     {
@@ -728,9 +728,18 @@
       "type": "VAC",
       "name": "RWY 11L/29R 11R/29L",
       "code": "",
-      "amdt": "2508A1",
-      "date": "2025-08-07",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
       "file": "/charts/SBBR/vac-rwy-11l-29r-11r-29l-rwy-11l-29r-11r-29l.pdf"
+    },
+    {
+      "key": "rwy-11l-29r-11r-29l-cat-h",
+      "type": "VAC",
+      "name": "RWY 11L/29R 11R/29L (CAT H)",
+      "code": "",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
+      "file": "/charts/SBBR/vac-rwy-11l-29r-11r-29l-cat-h-rwy-11l-29r-11r-29l-cat-h.pdf"
     }
   ]
 }
