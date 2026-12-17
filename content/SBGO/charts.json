@@ -1,6 +1,6 @@
 {
   "icao": "SBGO",
-  "syncedAt": "2026-12-11",
+  "syncedAt": "2026-12-17",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBGO",
   "charts": [
     {

@@ -1,6 +1,6 @@
 {
   "icao": "SBSP",
-  "syncedAt": "2026-12-11",
+  "syncedAt": "2026-12-17",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBSP",
   "charts": [
     {
@@ -146,6 +146,15 @@
       "amdt": "2601A1",
       "date": "2026-01-22",
       "file": "/charts/SBSP/pdc-sbsp-pdc-sbsp-pdc.pdf"
+    },
+    {
+      "key": "rea-xp",
+      "type": "REA",
+      "name": "XP-SÃO PAULO",
+      "code": "SBXP",
+      "amdt": "2612A1",
+      "date": "2026-11-26",
+      "file": "/charts/SBSP/rea-xp-xp-sao-paulo.pdf"
     },
     {
       "key": "omni-rwy-17l-17r-35l-35r",
