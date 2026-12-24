@@ -200,6 +200,135 @@
     ]
   },
   {
+    "id": "sid-rnpprego1c",
+    "type": "SID",
+    "runway": "02R",
+    "name": "RNP PREGO 1C",
+    "category": "CONV",
+    "chartKey": "RJ03R",
+    "geometryKey": "SID|RNPPREGO1C|02R",
+    "notes": "",
+    "fixes": [
+      "RJ039",
+      "RJ016",
+      "RJ022",
+      "MALDU",
+      "RJ532",
+      "PREGO",
+      "RJ518",
+      "SPINO",
+      "PAGAP",
+      "MONKA",
+      "PUNGA",
+      "IMBAP",
+      "EPKES",
+      "ADA",
+      "TISVA"
+    ],
+    "commonRoute": null,
+    "transitions": [
+      {
+        "fix": "RW02R",
+        "desc": "4 NM · ≤7000 ft · via RJ016 → RJ022 → MALDU → RJ532"
+      },
+      {
+        "fix": "MONKA",
+        "desc": "49.48 NM · via RJ518 → SPINO → PAGAP"
+      },
+      {
+        "fix": "IMBAP",
+        "desc": "43.7 NM · via RJ518 → SPINO → PUNGA"
+      },
+      {
+        "fix": "ADA",
+        "desc": "31.68 NM · via EPKES"
+      },
+      {
+        "fix": "TISVA",
+        "desc": "30.1 NM · via EPKES"
+      }
+    ]
+  },
+  {
+    "id": "sid-rnpevkox1g",
+    "type": "SID",
+    "runway": "02R/20L",
+    "name": "RNP EVKOX 1G",
+    "category": "CONV",
+    "chartKey": "RJ03O",
+    "geometryKey": "SID|RNPEVKOX1G|02R/20L",
+    "notes": "",
+    "fixes": [
+      "RJ038",
+      "RJ006",
+      "RJ076",
+      "RJ078",
+      "EVSOB",
+      "RJ039",
+      "RJ016",
+      "RJ022",
+      "MALDU",
+      "UTGAT",
+      "EVKOX",
+      "ISLIM",
+      "DOVDA",
+      "RJ501",
+      "RJ516",
+      "DADPU",
+      "PAPIS",
+      "RJ512",
+      "RJ513",
+      "RJ514",
+      "GROIN",
+      "RJ508",
+      "RJ509",
+      "RJ511",
+      "REPUK",
+      "KAGAP",
+      "TOMOR",
+      "RJ506",
+      "RJ507",
+      "RJ529",
+      "BITAK",
+      "ALEJO"
+    ],
+    "commonRoute": null,
+    "transitions": [
+      {
+        "fix": "RW20L",
+        "desc": "3.73 NM · via RJ006 → RJ076 → RJ078"
+      },
+      {
+        "fix": "RW02R",
+        "desc": "4.74 NM · via RJ016 → RJ022 → MALDU → UTGAT"
+      },
+      {
+        "fix": "PAPIS",
+        "desc": "29.28 NM · via EVKOX → ISLIM → DOVDA → RJ501 → RJ516 → DADPU"
+      },
+      {
+        "fix": "GROIN",
+        "desc": "25.78 NM · via EVKOX → ISLIM → DOVDA → RJ512 → RJ513 → RJ514"
+      },
+      {
+        "fix": "TOMOR",
+        "desc": "14.52 NM · via EVKOX → ISLIM → RJ508 → RJ509 → RJ511 → REPUK → KAGAP"
+      },
+      {
+        "fix": "KAGAP",
+        "desc": "32.88 NM · via EVKOX → ISLIM → RJ508 → RJ509 → RJ511 → REPUK"
+      },
+      {
+        "fix": "BITAK",
+        "desc": "17.14 NM · via EVKOX → RJ506 → RJ507 → RJ529"
+      },
+      {
+        "fix": "ALEJO",
+        "desc": "22.63 NM · via EVKOX → ISLIM → RJ508 → RJ509 → RJ511 → REPUK"
+      }
+    ]
+  },
+  {
     "id": "sid-rnpevkox2f",
     "type": "SID",
     "runway": "02R/20L",
@@ -408,6 +537,57 @@
       {
         "fix": "DAKDA",
         "desc": "53.08 NM · via BUSVO → PCX → ASKAV → ISRIN"
+      }
+    ]
+  },
+  {
+    "id": "sid-rnppudib1a",
+    "type": "SID",
+    "runway": "20L",
+    "name": "RNP PUDIB 1A",
+    "category": "CONV",
+    "chartKey": "RJ03Q",
+    "geometryKey": "SID|RNPPUDIB1A|20L",
+    "notes": "",
+    "fixes": [
+      "RJ038",
+      "RJ006",
+      "RJ076",
+      "RJ078",
+      "EVSOB",
+      "RJ517",
+      "PUDIB",
+      "EPKES",
+      "ADA",
+      "RJ518",
+      "SPINO",
+      "PUNGA",
+      "IMBAP",
+      "TISVA",
+      "PAGAP",
+      "MONKA"
+    ],
+    "commonRoute": null,
+    "transitions": [
+      {
+        "fix": "RW20L",
+        "desc": "4.86 NM · ≤7000 ft · via RJ006 → RJ076 → RJ078 → EVSOB → RJ517"
+      },
+      {
+        "fix": "ADA",
+        "desc": "31.68 NM · via EPKES"
+      },
+      {
+        "fix": "IMBAP",
+        "desc": "43.7 NM · via RJ518 → SPINO → PUNGA"
+      },
+      {
+        "fix": "TISVA",
+        "desc": "30.1 NM · via EPKES"
+      },
+      {
+        "fix": "MONKA",
+        "desc": "49.48 NM · via RJ518 → SPINO → PAGAP"
       }
     ]
   },

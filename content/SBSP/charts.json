@@ -1,6 +1,6 @@
 {
   "icao": "SBSP",
-  "syncedAt": "2026-12-17",
+  "syncedAt": "2026-12-24",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBSP",
   "charts": [
     {
@@ -17,8 +17,8 @@
       "type": "ARC",
       "name": "ARC SÃO PAULO",
       "code": "SBXP",
-      "amdt": "2612A1",
-      "date": "2026-11-26",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBSP/arc-sbxp-arc-sao-paulo.pdf"
     },
     {
@@ -26,8 +26,8 @@
       "type": "ATCSMAC",
       "name": "TMA SÃO PAULO",
       "code": "SBXP",
-      "amdt": "2611A1",
-      "date": "2026-10-29",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBSP/atcsmac-sbxp-tma-sao-paulo.pdf"
     },
     {
@@ -152,8 +152,8 @@
       "type": "REA",
       "name": "XP-SÃO PAULO",
       "code": "SBXP",
-      "amdt": "2612A1",
-      "date": "2026-11-26",
+      "amdt": "2613A0",
+      "date": "2026-12-24",
       "file": "/charts/SBSP/rea-xp-xp-sao-paulo.pdf"
     },
     {
@@ -166,15 +166,6 @@
       "file": "/charts/SBSP/sid-omni-rwy-17l-17r-35l-35r-omni-rwy-17l-17r-35l-35r.pdf"
     },
     {
-      "key": "SP02K",
-      "type": "SID",
-      "name": "RNAV BAIAN 3A RWY 17R/17L",
-      "code": "SP02K",
-      "amdt": "2610A1",
-      "date": "2026-10-01",
-      "file": "/charts/SBSP/sid-sp02k-rnav-baian-3a-rwy-17r-17l.pdf"
-    },
-    {
       "key": "SP02I",
       "type": "SID",
       "name": "RNAV BAIAN 3B RWY 35R/35L",
@@ -182,6 +173,15 @@
       "amdt": "2609A1",
       "date": "2026-09-03",
       "file": "/charts/SBSP/sid-sp02i-rnav-baian-3b-rwy-35r-35l.pdf"
+    },
+    {
+      "key": "SP02K",
+      "type": "SID",
+      "name": "RNAV BAIAN 4A RWY 17R/17L",
+      "code": "SP02K",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBSP/sid-sp02k-rnav-baian-4a-rwy-17r-17l.pdf"
     },
     {
       "key": "SP02J",
@@ -213,37 +213,37 @@
     {
       "key": "SP02F",
       "type": "SID",
-      "name": "RNAV UGTIX 1B RWY 35R / 35L",
+      "name": "RNAV UGTIX 1B RWY 35R/35L",
       "code": "SP02F",
-      "amdt": "2610A1",
-      "date": "2026-10-01",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBSP/sid-sp02f-rnav-ugtix-1b-rwy-35r-35l.pdf"
     },
     {
       "key": "SP02E",
       "type": "SID",
-      "name": "RNAV UGTIX 2A RWY 17R/17L",
+      "name": "RNAV UGTIX 3A RWY 17R/17L",
       "code": "SP02E",
-      "amdt": "2610A1",
-      "date": "2026-10-01",
-      "file": "/charts/SBSP/sid-sp02e-rnav-ugtix-2a-rwy-17r-17l.pdf"
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBSP/sid-sp02e-rnav-ugtix-3a-rwy-17r-17l.pdf"
     },
     {
       "key": "SP02L",
       "type": "SID",
-      "name": "RNAV UTKOM 1A RWY 17R/17L",
+      "name": "RNAV UTKOM 2A RWY 17R/17L",
       "code": "SP02L",
-      "amdt": "2610A1",
-      "date": "2026-10-01",
-      "file": "/charts/SBSP/sid-sp02l-rnav-utkom-1a-rwy-17r-17l.pdf"
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBSP/sid-sp02l-rnav-utkom-2a-rwy-17r-17l.pdf"
     },
     {
       "key": "SP02N",
       "type": "STAR",
       "name": "RNAV ANISE 1A - IBDAL 2A RWY 35R/35L",
       "code": "SP02N",
-      "amdt": "2609A1",
-      "date": "2026-09-03",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBSP/star-sp02n-rnav-anise-1a-ibdal-2a-rwy-35r-35l.pdf"
     },
     {
@@ -251,8 +251,8 @@
       "type": "STAR",
       "name": "RNAV OGTAL 2A RWY 17R/17L",
       "code": "SP02M",
-      "amdt": "2609A1",
-      "date": "2026-09-03",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBSP/star-sp02m-rnav-ogtal-2a-rwy-17r-17l.pdf"
     },
     {
@@ -260,8 +260,8 @@
       "type": "STAR",
       "name": "RNAV ORESU 1A RWY 17R/17L",
       "code": "SP01Y",
-      "amdt": "2609A1",
-      "date": "2026-09-03",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBSP/star-sp01y-rnav-oresu-1a-rwy-17r-17l.pdf"
     },
     {
@@ -269,8 +269,8 @@
       "type": "STAR",
       "name": "RNAV ORESU 1B RWY 35R/35L",
       "code": "SP01Z",
-      "amdt": "2609A1",
-      "date": "2026-09-03",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBSP/star-sp01z-rnav-oresu-1b-rwy-35r-35l.pdf"
     },
     {

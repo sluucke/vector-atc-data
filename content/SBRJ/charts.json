@@ -1,6 +1,6 @@
 {
   "icao": "SBRJ",
-  "syncedAt": "2026-12-17",
+  "syncedAt": "2026-12-24",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBRJ",
   "charts": [
     {
@@ -17,8 +17,8 @@
       "type": "ARC",
       "name": "ARC RIO DE JANEIRO",
       "code": "SBWJ",
-      "amdt": "2612A1",
-      "date": "2026-11-26",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBRJ/arc-sbwj-arc-rio-de-janeiro.pdf"
     },
     {
@@ -94,6 +94,51 @@
       "file": "/charts/SBRJ/iac-rj03c-rnp-m-rwy-20l.pdf"
     },
     {
+      "key": "RJ03N",
+      "type": "IAC",
+      "name": "RNP O RWY 20L (AR)",
+      "code": "RJ03N",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBRJ/iac-rj03n-rnp-o-rwy-20l-ar.pdf"
+    },
+    {
+      "key": "RJ03M",
+      "type": "IAC",
+      "name": "RNP P RWY 20L (AR)",
+      "code": "RJ03M",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBRJ/iac-rj03m-rnp-p-rwy-20l-ar.pdf"
+    },
+    {
+      "key": "RJ03L",
+      "type": "IAC",
+      "name": "RNP Q RWY 20L (AR)",
+      "code": "RJ03L",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBRJ/iac-rj03l-rnp-q-rwy-20l-ar.pdf"
+    },
+    {
+      "key": "RJ03K",
+      "type": "IAC",
+      "name": "RNP R RWY 02R (AR)",
+      "code": "RJ03K",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBRJ/iac-rj03k-rnp-r-rwy-02r-ar.pdf"
+    },
+    {
+      "key": "RJ03J",
+      "type": "IAC",
+      "name": "RNP S RWY 02R (AR)",
+      "code": "RJ03J",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBRJ/iac-rj03j-rnp-s-rwy-02r-ar.pdf"
+    },
+    {
       "key": "RJ02C",
       "type": "IAC",
       "name": "RNP T RWY 02R (AR)",
@@ -148,6 +193,15 @@
       "file": "/charts/SBRJ/iac-rj03d-rnp-y-rwy-20l-ar.pdf"
     },
     {
+      "key": "RJ03I",
+      "type": "IAC",
+      "name": "RNP Z RWY 02R (AR)",
+      "code": "RJ03I",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBRJ/iac-rj03i-rnp-z-rwy-02r-ar.pdf"
+    },
+    {
       "key": "RJ03H",
       "type": "IAC",
       "name": "VOR A RWY 20L",
@@ -170,8 +224,8 @@
       "type": "REA",
       "name": "WJ1-RIO DE JANEIRO",
       "code": "SBWJ",
-      "amdt": "2612A1",
-      "date": "2026-11-26",
+      "amdt": "2613A0",
+      "date": "2026-12-24",
       "file": "/charts/SBRJ/rea-wj1-wj1-rio-de-janeiro.pdf"
     },
     {
@@ -265,6 +319,15 @@
       "file": "/charts/SBRJ/sid-rj00p-rnav-pumso-4a-rwy-02r.pdf"
     },
     {
+      "key": "RJ03O",
+      "type": "SID",
+      "name": "RNP EVKOX 1G RWY 02R/20L (AR)",
+      "code": "RJ03O",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBRJ/sid-rj03o-rnp-evkox-1g-rwy-02r-20l-ar.pdf"
+    },
+    {
       "key": "RJ02J",
       "type": "SID",
       "name": "RNP EVKOX 2F RWY 02R/20L (AR)",
@@ -272,6 +335,24 @@
       "amdt": "2612A1",
       "date": "2026-11-26",
       "file": "/charts/SBRJ/sid-rj02j-rnp-evkox-2f-rwy-02r-20l-ar.pdf"
+    },
+    {
+      "key": "RJ03R",
+      "type": "SID",
+      "name": "RNP PREGO 1C RWY 02R (AR)",
+      "code": "RJ03R",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBRJ/sid-rj03r-rnp-prego-1c-rwy-02r-ar.pdf"
+    },
+    {
+      "key": "RJ03Q",
+      "type": "SID",
+      "name": "RNP PUDIB 1A RWY 20L (AR)",
+      "code": "RJ03Q",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBRJ/sid-rj03q-rnp-pudib-1a-rwy-20l-ar.pdf"
     },
     {
       "key": "RJ02V",
@@ -303,10 +384,10 @@
     {
       "key": "RJ02R",
       "type": "STAR",
-      "name": "RNAV MAKTI 1B SINAG 1B RWY 20L/20R",
+      "name": "RNAV MAKTI 1B - SINAG 1B RWY 20L/20R",
       "code": "RJ02R",
-      "amdt": "2612A1",
-      "date": "2026-11-26",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBRJ/star-rj02r-rnav-makti-1b-sinag-1b-rwy-20l-20r.pdf"
     },
     {
@@ -314,8 +395,8 @@
       "type": "STAR",
       "name": "RNAV MAKTI 2A - SINAG 1A RWY 02L/02R",
       "code": "RJ02S",
-      "amdt": "2612A1",
-      "date": "2026-11-26",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBRJ/star-rj02s-rnav-makti-2a-sinag-1a-rwy-02l-02r.pdf"
     },
     {

@@ -1,6 +1,6 @@
 {
   "icao": "SBBR",
-  "syncedAt": "2026-12-17",
+  "syncedAt": "2026-12-24",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBBR",
   "charts": [
     {
@@ -89,8 +89,8 @@
       "type": "ARC",
       "name": "ARC BRASÍLIA",
       "code": "SBWR",
-      "amdt": "2612A2",
-      "date": "2026-11-26",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBBR/arc-sbwr-arc-brasilia.pdf"
     },
     {
@@ -690,20 +690,20 @@
     {
       "key": "BR01F",
       "type": "STAR",
-      "name": "RNAV KOGNO 2A - SIPIG 2A RWY 11L 11R",
+      "name": "RNAV KOGNO 3A - SIPIG 3A RWY 11L/11R",
       "code": "BR01F",
-      "amdt": "2611A1",
-      "date": "2026-10-29",
-      "file": "/charts/SBBR/star-br01f-rnav-kogno-2a-sipig-2a-rwy-11l-11r.pdf"
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBBR/star-br01f-rnav-kogno-3a-sipig-3a-rwy-11l-11r.pdf"
     },
     {
       "key": "BR01H",
       "type": "STAR",
-      "name": "RNAV MOLTI 1B RWY 29L 29R",
+      "name": "RNAV MOLTI 2B RWY 29L/29R",
       "code": "BR01H",
-      "amdt": "2611A1",
-      "date": "2026-10-29",
-      "file": "/charts/SBBR/star-br01h-rnav-molti-1b-rwy-29l-29r.pdf"
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBBR/star-br01h-rnav-molti-2b-rwy-29l-29r.pdf"
     },
     {
       "key": "BR00Z",

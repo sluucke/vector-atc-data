@@ -1,6 +1,6 @@
 {
   "icao": "SBCF",
-  "syncedAt": "2026-12-17",
+  "syncedAt": "2026-12-24",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBCF",
   "charts": [
     {
@@ -220,6 +220,15 @@
       "file": "/charts/SBCF/sid-cf03i-rnav-busup-1c-rwy-16.pdf"
     },
     {
+      "key": "CF03W",
+      "type": "SID",
+      "name": "RNAV BUSUP 1E RWY 16",
+      "code": "CF03W",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBCF/sid-cf03w-rnav-busup-1e-rwy-16.pdf"
+    },
+    {
       "key": "CF01T",
       "type": "SID",
       "name": "RNAV EKUBA 1C RWY 16",
@@ -236,6 +245,15 @@
       "amdt": "2612A2",
       "date": "2026-11-26",
       "file": "/charts/SBCF/sid-cf01r-rnav-enlun-1a-rwy-16.pdf"
+    },
+    {
+      "key": "CF03V",
+      "type": "SID",
+      "name": "RNAV ENLUN 1E RWY 16",
+      "code": "CF03V",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBCF/sid-cf03v-rnav-enlun-1e-rwy-16.pdf"
     },
     {
       "key": "CF01W",

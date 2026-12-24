@@ -95,6 +95,58 @@
       }
     }
   },
+  "RJ03N": {
+    "file": "/charts/SBRJ/iac-rj03n-rnp-o-rwy-20l-ar.pdf",
+    "pages": {
+      "1": {
+        "width": 413.86,
+        "height": 623.62,
+        "affine": [
+          66.55929232,
+          0,
+          -4808361.99,
+          0,
+          -66.55929232,
+          -2602970.835
+        ],
+        "fixes": [
+          "RJ452",
+          "RJ906",
+          "RJ907",
+          "RJ908",
+          "RJ982",
+          "RW20L"
+        ],
+        "rmsMeters": 217
+      }
+    }
+  },
+  "RJ03K": {
+    "file": "/charts/SBRJ/iac-rj03k-rnp-r-rwy-02r-ar.pdf",
+    "pages": {
+      "1": {
+        "width": 413.86,
+        "height": 623.62,
+        "affine": [
+          25.07830608,
+          0,
+          -4808336.087,
+          0,
+          -25.07830608,
+          -2615384.814
+        ],
+        "fixes": [
+          "RJ701",
+          "RJ702",
+          "RJ704",
+          "RJ807",
+          "RJ901",
+          "RW02R"
+        ],
+        "rmsMeters": 162
+      }
+    }
+  },
   "RJ01G": {
     "file": "/charts/SBRJ/iac-rj01g-rnp-v-rwy-20l-ar.pdf",
     "pages": {

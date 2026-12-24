@@ -1,6 +1,6 @@
 {
   "SP02E": {
-    "file": "/charts/SBSP/sid-sp02e-rnav-ugtix-2a-rwy-17r-17l.pdf",
+    "file": "/charts/SBSP/sid-sp02e-rnav-ugtix-3a-rwy-17r-17l.pdf",
     "pages": {
       "1": {
         "width": 413.86,
@@ -14,7 +14,7 @@
           -2525335.214
         ],
         "fixes": [
-          "SP084",
+          "KOKMI",
           "SP086",
           "SP087",
           "SP088",
@@ -27,7 +27,7 @@
     }
   },
   "SP02L": {
-    "file": "/charts/SBSP/sid-sp02l-rnav-utkom-1a-rwy-17r-17l.pdf",
+    "file": "/charts/SBSP/sid-sp02l-rnav-utkom-2a-rwy-17r-17l.pdf",
     "pages": {
       "1": {
         "width": 413.86,

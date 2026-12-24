@@ -1,16 +1,16 @@
 {
   "icao": "SBNT",
-  "syncedAt": "2026-12-17",
+  "syncedAt": "2026-12-24",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBNT",
   "charts": [
     {
-      "key": "adc-sbnt",
+      "key": "sbnt-adc",
       "type": "ADC",
-      "name": "ADC SBNT",
+      "name": "SBNT ADC",
       "code": "",
-      "amdt": "2411A1",
-      "date": "2024-10-31",
-      "file": "/charts/SBNT/adc-adc-sbnt-adc-sbnt.pdf"
+      "amdt": "2613A1",
+      "date": "2026-12-24",
+      "file": "/charts/SBNT/adc-sbnt-adc-sbnt-adc.pdf"
     },
     {
       "key": "arc-sbxt",
@@ -71,8 +71,8 @@
       "type": "IAC",
       "name": "RNP RWY 16R",
       "code": "NT00R",
-      "amdt": "2310A2",
-      "date": "2023-10-05",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBNT/iac-nt00r-rnp-rwy-16r.pdf"
     },
     {
@@ -134,8 +134,8 @@
       "type": "IAC",
       "name": "VOR Z RWY 16R",
       "code": "NT00M",
-      "amdt": "2504A1",
-      "date": "2025-04-17",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBNT/iac-nt00m-vor-z-rwy-16r.pdf"
     },
     {
@@ -251,8 +251,8 @@
       "type": "VAC",
       "name": "RWY 16L/34R - 16R/34L",
       "code": "",
-      "amdt": "2306A1",
-      "date": "2023-06-15",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBNT/vac-rwy-16l-34r-16r-34l-rwy-16l-34r-16r-34l.pdf"
     }
   ]

@@ -79,6 +79,36 @@
     ]
   },
   {
+    "id": "sid-busup1e",
+    "type": "SID",
+    "runway": "16",
+    "name": "BUSUP 1E",
+    "category": "RNAV",
+    "chartKey": "CF03W",
+    "geometryKey": "SID|BUSUP1E|16",
+    "notes": "",
+    "fixes": [
+      "ENLUN",
+      "CF088",
+      "BUSUP",
+      "CF099",
+      "PABES",
+      "UBNAK",
+      "RORIP"
+    ],
+    "commonRoute": "ENLUN → CF088 → BUSUP",
+    "transitions": [
+      {
+        "fix": "PABES",
+        "desc": "47.88 NM · via CF099"
+      },
+      {
+        "fix": "RORIP",
+        "desc": "55.57 NM · via UBNAK"
+      }
+    ]
+  },
+  {
     "id": "sid-ekuba1c",
     "type": "SID",
     "runway": "16",
@@ -123,6 +153,68 @@
     "category": "RNAV",
     "chartKey": "CF01R",
     "geometryKey": "SID|ENLUN1A|16",
+    "notes": "",
+    "fixes": [
+      "ENLUN",
+      "CF088",
+      "BUSUP",
+      "CF099",
+      "PABES",
+      "CF186",
+      "CF094",
+      "ANSEM",
+      "CF092",
+      "CF093",
+      "EGBIG",
+      "CF089",
+      "TILTA",
+      "KADOR",
+      "CF143",
+      "CF111",
+      "MEXUS",
+      "UBNAK",
+      "RORIP"
+    ],
+    "commonRoute": "ENLUN",
+    "transitions": [
+      {
+        "fix": "PABES",
+        "desc": "47.88 NM · via CF088 → BUSUP → CF099"
+      },
+      {
+        "fix": "ANSEM",
+        "desc": "25.03 NM · via CF186 → CF094"
+      },
+      {
+        "fix": "EGBIG",
+        "desc": "28.5 NM · via CF092 → CF093"
+      },
+      {
+        "fix": "KADOR",
+        "desc": "34.1 NM · via CF089 → TILTA"
+      },
+      {
+        "fix": "MEXUS",
+        "desc": "27.52 NM · via CF143 → CF111"
+      },
+      {
+        "fix": "RORIP",
+        "desc": "55.57 NM · via CF088 → BUSUP → UBNAK"
+      },
+      {
+        "fix": "TILTA",
+        "desc": "14.02 NM · via CF089"
+      }
+    ]
+  },
+  {
+    "id": "sid-enlun1e",
+    "type": "SID",
+    "runway": "16",
+    "name": "ENLUN 1E",
+    "category": "RNAV",
+    "chartKey": "CF03V",
+    "geometryKey": "SID|ENLUN1E|16",
     "notes": "",
     "fixes": [
       "ENLUN",

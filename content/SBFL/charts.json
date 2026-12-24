@@ -1,6 +1,6 @@
 {
   "icao": "SBFL",
-  "syncedAt": "2026-12-17",
+  "syncedAt": "2026-12-24",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBFL",
   "charts": [
     {
@@ -17,8 +17,8 @@
       "type": "ARC",
       "name": "ARC FLORIANÓPOLIS",
       "code": "SBXF",
-      "amdt": "2610A1",
-      "date": "2026-10-01",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBFL/arc-sbxf-arc-florianopolis.pdf"
     },
     {

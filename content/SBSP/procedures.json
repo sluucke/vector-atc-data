@@ -1,15 +1,16 @@
 [
   {
-    "id": "sid-baian3a",
+    "id": "sid-baian4a",
     "type": "SID",
     "runway": "17R/17L",
-    "name": "BAIAN 3A",
+    "name": "BAIAN 4A",
     "category": "RNAV",
     "chartKey": "SP02K",
-    "geometryKey": "SID|BAIAN3A|17R/17L",
+    "geometryKey": "SID|BAIAN4A|17R/17L",
     "notes": "",
     "fixes": [
       "SP102",
+      "SP006",
       "BAIAN",
       "SP103",
       "ISOXO",
@@ -23,15 +24,15 @@
     "transitions": [
       {
         "fix": "RWY17R",
-        "desc": "conforme coding table"
+        "desc": "≥6500 ft"
       },
       {
         "fix": "RWY17L",
-        "desc": "conforme coding table"
+        "desc": "≥6500 ft"
       },
       {
         "fix": "COMMON",
-        "desc": "20.3 NM"
+        "desc": "14.52 NM · via SP006"
       },
       {
         "fix": "VUMEV",
@@ -97,19 +98,19 @@
     ]
   },
   {
-    "id": "sid-ugtix2a",
+    "id": "sid-ugtix3a",
     "type": "SID",
     "runway": "17R/17L",
-    "name": "UGTIX 2A",
+    "name": "UGTIX 3A",
     "category": "RNAV",
     "chartKey": "SP02E",
-    "geometryKey": "SID|UGTIX2A|17R/17L",
+    "geometryKey": "SID|UGTIX3A|17R/17L",
     "notes": "",
     "fixes": [
       "SP104",
       "SP106",
       "UTKOM",
-      "SP084",
+      "KOKMI",
       "SP086",
       "UGTIX",
       "LESSA",
@@ -132,7 +133,7 @@
       },
       {
         "fix": "COMMON",
-        "desc": "18.88 NM · ≥24000 ft · via SP106 → UTKOM → SP084 → SP086"
+        "desc": "18.88 NM · ≥24000 ft · via SP106 → UTKOM → KOKMI → SP086"
       },
       {
         "fix": "VURDU",
@@ -153,13 +154,13 @@
     ]
   },
   {
-    "id": "sid-utkom1a",
+    "id": "sid-utkom2a",
     "type": "SID",
     "runway": "17R/17L",
-    "name": "UTKOM 1A",
+    "name": "UTKOM 2A",
     "category": "RNAV",
     "chartKey": "SP02L",
-    "geometryKey": "SID|UTKOM1A|17R/17L",
+    "geometryKey": "SID|UTKOM2A|17R/17L",
     "notes": "",
     "fixes": [
       "SP104",
@@ -182,7 +183,7 @@
       },
       {
         "fix": "COMMON",
-        "desc": "9.37 NM · via SP106"
+        "desc": "9.37 NM · ≥9000 ft · via SP106"
       },
       {
         "fix": "MADNI",
@@ -362,7 +363,7 @@
       "SP082",
       "SP083",
       "SEDLO",
-      "SP084",
+      "KOKMI",
       "SP086",
       "UGTIX",
       "LESSA",
@@ -422,7 +423,7 @@
       "OTAGA",
       "NEKIG",
       "MAVKA",
-      "SP031",
+      "ASIRO",
       "PRUMO",
       "IROPU",
       "LUVDI"
@@ -446,14 +447,14 @@
     "fixes": [
       "IBDAL",
       "MANLO",
-      "SP033",
+      "GAXAD",
       "OGTAL",
       "ANISE",
-      "SP091",
-      "SP111",
-      "SP099",
-      "SP101",
-      "SP032",
+      "OBLOK",
+      "DOKBO",
+      "BUTIM",
+      "DIBID",
+      "BOMAG",
       "KOMGU"
     ],
     "entryFixes": [
@@ -474,12 +475,12 @@
     "notes": "",
     "fixes": [
       "ANISE",
-      "SP091",
-      "SP111",
+      "OBLOK",
+      "DOKBO",
       "OGTAL",
       "IBDAL",
       "MANLO",
-      "SP033",
+      "GAXAD",
       "ESUNI"
     ],
     "entryFixes": [
@@ -506,7 +507,7 @@
       "OTAGA",
       "NEKIG",
       "MAVKA",
-      "SP031",
+      "ASIRO",
       "PRUMO",
       "IROPU",
       "KOMGU",

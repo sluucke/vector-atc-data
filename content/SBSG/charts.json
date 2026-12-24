@@ -1,6 +1,6 @@
 {
   "icao": "SBSG",
-  "syncedAt": "2026-12-17",
+  "syncedAt": "2026-12-24",
   "source": "https://aisweb.decea.mil.br/api/?area=cartas&icaoCode=SBSG",
   "charts": [
     {
@@ -53,8 +53,8 @@
       "type": "IAC",
       "name": "RNP RWY 30",
       "code": "SG00E",
-      "amdt": "2310A2",
-      "date": "2023-10-05",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBSG/iac-sg00e-rnp-rwy-30.pdf"
     },
     {
@@ -89,8 +89,8 @@
       "type": "IAC",
       "name": "VOR RWY 30",
       "code": "SG00C",
-      "amdt": "2509A1",
-      "date": "2025-09-04",
+      "amdt": "2613A1",
+      "date": "2026-12-24",
       "file": "/charts/SBSG/iac-sg00c-vor-rwy-30.pdf"
     },
     {

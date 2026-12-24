@@ -1206,13 +1206,13 @@
     "iaf": "SIPIG"
   },
   {
-    "id": "star-kogno2a",
+    "id": "star-kogno3a",
     "type": "STAR",
     "runway": "11L/11R",
-    "name": "KOGNO 2A",
+    "name": "KOGNO 3A",
     "category": "RNAV",
     "chartKey": "BR01F",
-    "geometryKey": "STAR|KOGNO2A|11L/11R",
+    "geometryKey": "STAR|KOGNO3A|11L/11R",
     "notes": "",
     "fixes": [
       "DALMU",
@@ -1220,6 +1220,7 @@
       "MOLTI",
       "OPGOL",
       "ISIPI",
+      "VANUT",
       "NEDES",
       "MOPDA",
       "BR056",
@@ -1229,6 +1230,7 @@
       "DALMU",
       "OPGOL",
       "ISIPI",
+      "VANUT",
       "COMMON"
     ],
     "route": null,
@@ -1262,13 +1264,13 @@
     "iaf": "SIPIG"
   },
   {
-    "id": "star-sipig2a",
+    "id": "star-sipig3a",
     "type": "STAR",
     "runway": "11L/11R",
-    "name": "SIPIG 2A",
+    "name": "SIPIG 3A",
     "category": "RNAV",
     "chartKey": "BR01F",
-    "geometryKey": "STAR|SIPIG2A|11L/11R",
+    "geometryKey": "STAR|SIPIG3A|11L/11R",
     "notes": "",
     "fixes": [
       "DALMU",
@@ -1276,6 +1278,7 @@
       "MOLTI",
       "OPGOL",
       "ISIPI",
+      "IF",
       "NEDES",
       "MOPDA",
       "BR046",
@@ -1285,6 +1288,7 @@
       "DALMU",
       "OPGOL",
       "ISIPI",
+      "VANUT",
       "COMMON"
     ],
     "route": null,
@@ -1379,18 +1383,19 @@
     "iaf": "EDVIV"
   },
   {
-    "id": "star-molti1b",
+    "id": "star-molti2b",
     "type": "STAR",
     "runway": "29L/29R",
-    "name": "MOLTI 1B",
+    "name": "MOLTI 2B",
     "category": "RNAV",
     "chartKey": "BR01H",
-    "geometryKey": "STAR|MOLTI1B|29L/29R",
+    "geometryKey": "STAR|MOLTI2B|29L/29R",
     "notes": "",
     "fixes": [
       "DALMU",
       "MOLTI",
       "OPGOL",
+      "VANUT",
       "ISIPI",
       "BR159",
       "NEDES",
@@ -1399,6 +1404,7 @@
     "entryFixes": [
       "DALMU",
       "OPGOL",
+      "VANUT",
       "ISIPI"
     ],
     "route": null,
